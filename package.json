@@ -1,0 +1,11 @@
+{
+  "name": "lingfei-finance-platform",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix web-admin run dev",
+    "build": "npm --prefix web-admin run build",
+    "test": "npm --prefix web-admin run test",
+    "test:e2e": "npm --prefix web-admin run test:e2e"
+  }
+}

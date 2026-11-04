@@ -1,0 +1,2413 @@
+{
+  "menus": [
+    {
+      "id": "workspace",
+      "title": "工作台",
+      "icon": "dashboard",
+      "children": [
+        {
+          "id": "page-2",
+          "title": "我的工作台",
+          "icon": "dashboard",
+          "pageId": "UI-002",
+          "path": "/"
+        },
+        {
+          "id": "page-1",
+          "title": "经营总览",
+          "icon": "dashboard",
+          "pageId": "UI-001",
+          "path": "/boards/overview",
+          "permission": "dashboard.company"
+        },
+        {
+          "id": "page-3",
+          "title": "消息中心",
+          "icon": "dashboard",
+          "pageId": "UI-003",
+          "path": "/workspace/messages"
+        }
+      ]
+    },
+    {
+      "id": "projects",
+      "title": "项目管理",
+      "icon": "project",
+      "children": [
+        {
+          "id": "page-15",
+          "title": "项目台账",
+          "icon": "project",
+          "pageId": "UI-015",
+          "path": "/projects",
+          "permission": "project.read"
+        },
+        {
+          "id": "page-16",
+          "title": "项目档案",
+          "icon": "project",
+          "pageId": "UI-016",
+          "path": "/projects/profile",
+          "permission": "project.read"
+        },
+        {
+          "id": "page-17",
+          "title": "项目预算",
+          "icon": "project",
+          "pageId": "UI-017",
+          "path": "/projects/budgets",
+          "permission": "project.read"
+        },
+        {
+          "id": "page-18",
+          "title": "成本归集",
+          "icon": "project",
+          "pageId": "UI-018",
+          "path": "/projects/costs",
+          "permission": "project.read"
+        },
+        {
+          "id": "page-19",
+          "title": "收入与验收",
+          "icon": "project",
+          "pageId": "UI-019",
+          "path": "/projects/revenue",
+          "permission": "project.read"
+        },
+        {
+          "id": "page-20",
+          "title": "项目经营看板",
+          "icon": "project",
+          "pageId": "UI-020",
+          "path": "/boards/projects",
+          "permission": "dashboard.project"
+        },
+        {
+          "id": "page-21",
+          "title": "费用分摊",
+          "icon": "project",
+          "pageId": "UI-021",
+          "path": "/projects/allocations",
+          "permission": "project.read"
+        },
+        {
+          "id": "page-22",
+          "title": "项目收尾",
+          "icon": "project",
+          "pageId": "UI-022",
+          "path": "/projects/closing",
+          "permission": "project.read"
+        },
+        {
+          "id": "page-93",
+          "title": "项目阶段与成员",
+          "icon": "project",
+          "pageId": "UI-093",
+          "path": "/projects/members",
+          "permission": "project.read"
+        }
+      ]
+    },
+    {
+      "id": "contracts",
+      "title": "合同管理",
+      "icon": "contract",
+      "children": [
+        {
+          "id": "page-23",
+          "title": "销售合同",
+          "icon": "contract",
+          "pageId": "UI-023",
+          "path": "/contracts/sales",
+          "permission": "project.read"
+        },
+        {
+          "id": "page-24",
+          "title": "合同履约",
+          "icon": "contract",
+          "pageId": "UI-024",
+          "path": "/contracts/performance",
+          "permission": "project.read"
+        },
+        {
+          "id": "page-25",
+          "title": "采购与分包合同",
+          "icon": "contract",
+          "pageId": "UI-025",
+          "path": "/contracts/purchase",
+          "permission": "project.read"
+        },
+        {
+          "id": "page-26",
+          "title": "合同变更",
+          "icon": "contract",
+          "pageId": "UI-026",
+          "path": "/contracts/changes",
+          "permission": "project.read"
+        }
+      ]
+    },
+    {
+      "id": "procurement",
+      "title": "采购管理",
+      "icon": "purchase",
+      "children": [
+        {
+          "id": "page-27",
+          "title": "采购申请",
+          "icon": "purchase",
+          "pageId": "UI-027",
+          "path": "/procurement/requests",
+          "permission": "project.read"
+        },
+        {
+          "id": "page-28",
+          "title": "采购订单",
+          "icon": "purchase",
+          "pageId": "UI-028",
+          "path": "/procurement/orders",
+          "permission": "project.read"
+        },
+        {
+          "id": "page-29",
+          "title": "到货与服务验收",
+          "icon": "purchase",
+          "pageId": "UI-029",
+          "path": "/procurement/acceptance",
+          "permission": "project.read"
+        },
+        {
+          "id": "page-92",
+          "title": "采购三单匹配",
+          "icon": "purchase",
+          "pageId": "UI-092",
+          "path": "/procurement/matching",
+          "permission": "project.read"
+        }
+      ]
+    },
+    {
+      "id": "expenses",
+      "title": "费用管理",
+      "icon": "expense",
+      "children": [
+        {
+          "id": "page-30",
+          "title": "费用申请",
+          "icon": "expense",
+          "pageId": "UI-030",
+          "path": "/expenses/requests",
+          "permission": "expense.read"
+        },
+        {
+          "id": "page-31",
+          "title": "费用报销",
+          "icon": "expense",
+          "pageId": "UI-031",
+          "path": "/expenses",
+          "permission": "expense.read"
+        },
+        {
+          "id": "page-32",
+          "title": "报销审核",
+          "icon": "expense",
+          "pageId": "UI-032",
+          "path": "/expenses/reviews",
+          "permission": "expense.read"
+        },
+        {
+          "id": "page-33",
+          "title": "员工借还款",
+          "icon": "expense",
+          "pageId": "UI-033",
+          "path": "/expenses/advances",
+          "permission": "expense.read"
+        }
+      ]
+    },
+    {
+      "id": "ledger",
+      "title": "往来管理",
+      "icon": "ledger",
+      "children": [
+        {
+          "id": "receivables",
+          "title": "应收管理",
+          "icon": "ledger",
+          "children": [
+            {
+              "id": "page-34",
+              "title": "应收台账",
+              "icon": "ledger",
+              "pageId": "UI-034",
+              "path": "/ledger",
+              "permission": "ledger.read"
+            },
+            {
+              "id": "page-35",
+              "title": "回款认领",
+              "icon": "ledger",
+              "pageId": "UI-035",
+              "path": "/receivables/receipts",
+              "permission": "ledger.read"
+            },
+            {
+              "id": "page-36",
+              "title": "应收核销",
+              "icon": "ledger",
+              "pageId": "UI-036",
+              "path": "/receivables/allocations",
+              "permission": "ledger.read"
+            },
+            {
+              "id": "page-37",
+              "title": "催收与信用",
+              "icon": "ledger",
+              "pageId": "UI-037",
+              "path": "/receivables/collection",
+              "permission": "ledger.read"
+            }
+          ]
+        },
+        {
+          "id": "payables",
+          "title": "应付管理",
+          "icon": "ledger",
+          "children": [
+            {
+              "id": "page-38",
+              "title": "应付台账",
+              "icon": "ledger",
+              "pageId": "UI-038",
+              "path": "/payables/ledger",
+              "permission": "ledger.read"
+            },
+            {
+              "id": "page-39",
+              "title": "预付登记",
+              "icon": "ledger",
+              "pageId": "UI-039",
+              "path": "/payables/prepayments",
+              "permission": "ledger.read"
+            },
+            {
+              "id": "page-40",
+              "title": "应付核销",
+              "icon": "ledger",
+              "pageId": "UI-040",
+              "path": "/payables/allocations",
+              "permission": "ledger.read"
+            }
+          ]
+        },
+        {
+          "id": "page-41",
+          "title": "往来对账",
+          "icon": "ledger",
+          "pageId": "UI-041",
+          "path": "/ledger/reconciliation",
+          "permission": "ledger.read"
+        }
+      ]
+    },
+    {
+      "id": "treasury",
+      "title": "资金管理",
+      "icon": "treasury",
+      "children": [
+        {
+          "id": "page-42",
+          "title": "付款申请",
+          "icon": "treasury",
+          "pageId": "UI-042",
+          "path": "/treasury/requests",
+          "permission": "treasury.read"
+        },
+        {
+          "id": "page-43",
+          "title": "付款执行",
+          "icon": "treasury",
+          "pageId": "UI-043",
+          "path": "/treasury",
+          "permission": "treasury.read"
+        },
+        {
+          "id": "page-44",
+          "title": "转账与退款",
+          "icon": "treasury",
+          "pageId": "UI-044",
+          "path": "/treasury/transfers",
+          "permission": "treasury.read"
+        },
+        {
+          "id": "page-45",
+          "title": "银行流水",
+          "icon": "treasury",
+          "pageId": "UI-045",
+          "path": "/treasury/statements",
+          "permission": "treasury.read"
+        },
+        {
+          "id": "page-46",
+          "title": "资金计划",
+          "icon": "treasury",
+          "pageId": "UI-046",
+          "path": "/treasury/plans",
+          "permission": "treasury.read"
+        },
+        {
+          "id": "page-47",
+          "title": "银行余额与对账",
+          "icon": "treasury",
+          "pageId": "UI-047",
+          "path": "/treasury/reconciliation",
+          "permission": "treasury.read"
+        }
+      ]
+    },
+    {
+      "id": "invoices",
+      "title": "发票管理",
+      "icon": "invoice",
+      "children": [
+        {
+          "id": "page-48",
+          "title": "开票申请",
+          "icon": "invoice",
+          "pageId": "UI-048",
+          "path": "/invoices/requests",
+          "permission": "ledger.read"
+        },
+        {
+          "id": "page-49",
+          "title": "销项发票",
+          "icon": "invoice",
+          "pageId": "UI-049",
+          "path": "/invoices/sales",
+          "permission": "ledger.read"
+        },
+        {
+          "id": "page-50",
+          "title": "进项发票",
+          "icon": "invoice",
+          "pageId": "UI-050",
+          "path": "/invoices/purchase",
+          "permission": "ledger.read"
+        }
+      ]
+    },
+    {
+      "id": "accounting",
+      "title": "财务核算",
+      "icon": "accounting",
+      "children": [
+        {
+          "id": "page-51",
+          "title": "凭证模板",
+          "icon": "accounting",
+          "pageId": "UI-051",
+          "path": "/accounting/templates",
+          "permission": "ledger.read"
+        },
+        {
+          "id": "page-52",
+          "title": "凭证草稿",
+          "icon": "accounting",
+          "pageId": "UI-052",
+          "path": "/accounting/drafts",
+          "permission": "ledger.read"
+        },
+        {
+          "id": "page-53",
+          "title": "记账凭证",
+          "icon": "accounting",
+          "pageId": "UI-053",
+          "path": "/accounting/vouchers",
+          "permission": "ledger.read"
+        },
+        {
+          "id": "page-54",
+          "title": "总账与明细账",
+          "icon": "accounting",
+          "pageId": "UI-054",
+          "path": "/accounting/ledger",
+          "permission": "ledger.read"
+        },
+        {
+          "id": "page-55",
+          "title": "财务报表",
+          "icon": "accounting",
+          "pageId": "UI-055",
+          "path": "/accounting/statements",
+          "permission": "ledger.read"
+        },
+        {
+          "id": "page-56",
+          "title": "期末处理",
+          "icon": "accounting",
+          "pageId": "UI-056",
+          "path": "/accounting/period-end",
+          "permission": "ledger.read"
+        },
+        {
+          "id": "page-57",
+          "title": "结账控制台",
+          "icon": "accounting",
+          "pageId": "UI-057",
+          "path": "/accounting/closing",
+          "permission": "ledger.read"
+        }
+      ]
+    },
+    {
+      "id": "assets",
+      "title": "资产管理",
+      "icon": "asset",
+      "children": [
+        {
+          "id": "page-58",
+          "title": "固定资产与人工成本",
+          "icon": "asset",
+          "pageId": "UI-058",
+          "path": "/assets/cards",
+          "permission": "inventory.read"
+        },
+        {
+          "id": "page-91",
+          "title": "项目设备台账",
+          "icon": "asset",
+          "pageId": "UI-091",
+          "path": "/assets/project-equipment",
+          "permission": "inventory.read"
+        }
+      ]
+    },
+    {
+      "id": "reports",
+      "title": "报表中心",
+      "icon": "report",
+      "children": [
+        {
+          "id": "page-59",
+          "title": "经营分析",
+          "icon": "report",
+          "pageId": "UI-059",
+          "path": "/reports",
+          "permission": "reports.read"
+        },
+        {
+          "id": "page-60",
+          "title": "预算与成本差异",
+          "icon": "report",
+          "pageId": "UI-060",
+          "path": "/reports/variance",
+          "permission": "reports.read"
+        }
+      ]
+    },
+    {
+      "id": "tax",
+      "title": "税务管理",
+      "icon": "tax",
+      "children": [
+        {
+          "id": "page-61",
+          "title": "税种与政策",
+          "icon": "tax",
+          "pageId": "UI-061",
+          "path": "/tax/policies",
+          "permission": "ledger.read"
+        },
+        {
+          "id": "page-62",
+          "title": "税务测算与申报",
+          "icon": "tax",
+          "pageId": "UI-062",
+          "path": "/tax/declarations",
+          "permission": "ledger.read"
+        },
+        {
+          "id": "page-63",
+          "title": "完税与税会差异",
+          "icon": "tax",
+          "pageId": "UI-063",
+          "path": "/tax/payments",
+          "permission": "ledger.read"
+        }
+      ]
+    },
+    {
+      "id": "warehouse",
+      "title": "仓储管理",
+      "icon": "inventory",
+      "children": [
+        {
+          "id": "warehouse-master",
+          "title": "仓储档案",
+          "icon": "inventory",
+          "children": [
+            {
+              "id": "page-65",
+              "title": "仓库档案",
+              "icon": "inventory",
+              "pageId": "UI-065",
+              "path": "/warehouse/master/warehouses",
+              "permission": "inventory.read"
+            },
+            {
+              "id": "page-66",
+              "title": "库区与库位",
+              "icon": "inventory",
+              "pageId": "UI-066",
+              "path": "/warehouse/master/locations",
+              "permission": "inventory.read"
+            },
+            {
+              "id": "page-67",
+              "title": "物料档案",
+              "icon": "inventory",
+              "pageId": "UI-067",
+              "path": "/warehouse/master/materials",
+              "permission": "inventory.read"
+            },
+            {
+              "id": "page-68",
+              "title": "单位与条码",
+              "icon": "inventory",
+              "pageId": "UI-068",
+              "path": "/warehouse/master/units",
+              "permission": "inventory.read"
+            },
+            {
+              "id": "page-69",
+              "title": "供应商物料价目",
+              "icon": "inventory",
+              "pageId": "UI-069",
+              "path": "/warehouse/master/prices",
+              "permission": "inventory.read"
+            }
+          ]
+        },
+        {
+          "id": "warehouse-inbound",
+          "title": "入库管理",
+          "icon": "inventory",
+          "children": [
+            {
+              "id": "page-70",
+              "title": "到货与质检",
+              "icon": "inventory",
+              "pageId": "UI-070",
+              "path": "/warehouse/inbound/inspection",
+              "permission": "inventory.read"
+            },
+            {
+              "id": "page-71",
+              "title": "采购入库",
+              "icon": "inventory",
+              "pageId": "UI-071",
+              "path": "/warehouse/inbound/purchase",
+              "permission": "inventory.read"
+            },
+            {
+              "id": "page-72",
+              "title": "其他入库",
+              "icon": "inventory",
+              "pageId": "UI-072",
+              "path": "/warehouse/inbound/other",
+              "permission": "inventory.read"
+            },
+            {
+              "id": "page-83",
+              "title": "采购退货",
+              "icon": "inventory",
+              "pageId": "UI-083",
+              "path": "/warehouse/inbound/returns",
+              "permission": "inventory.read"
+            }
+          ]
+        },
+        {
+          "id": "warehouse-stock",
+          "title": "库存台账",
+          "icon": "inventory",
+          "children": [
+            {
+              "id": "page-73",
+              "title": "库存余额",
+              "icon": "inventory",
+              "pageId": "UI-073",
+              "path": "/inventory",
+              "permission": "inventory.read"
+            },
+            {
+              "id": "page-74",
+              "title": "批次与序列号",
+              "icon": "inventory",
+              "pageId": "UI-074",
+              "path": "/warehouse/stock/batches",
+              "permission": "inventory.read"
+            },
+            {
+              "id": "page-88",
+              "title": "库存预警",
+              "icon": "inventory",
+              "pageId": "UI-088",
+              "path": "/warehouse/stock/warnings",
+              "permission": "inventory.read"
+            },
+            {
+              "id": "page-89",
+              "title": "收发存与追溯",
+              "icon": "inventory",
+              "pageId": "UI-089",
+              "path": "/warehouse/stock/movements",
+              "permission": "inventory.read"
+            }
+          ]
+        },
+        {
+          "id": "warehouse-issue",
+          "title": "领用与借还",
+          "icon": "inventory",
+          "children": [
+            {
+              "id": "page-75",
+              "title": "项目备料计划",
+              "icon": "inventory",
+              "pageId": "UI-075",
+              "path": "/warehouse/issues/plans",
+              "permission": "inventory.read"
+            },
+            {
+              "id": "page-76",
+              "title": "领用申请",
+              "icon": "inventory",
+              "pageId": "UI-076",
+              "path": "/warehouse/issues/requests",
+              "permission": "inventory.read"
+            },
+            {
+              "id": "page-77",
+              "title": "公司仓领用出库",
+              "icon": "inventory",
+              "pageId": "UI-077",
+              "path": "/warehouse/issues/company",
+              "permission": "inventory.read"
+            },
+            {
+              "id": "page-78",
+              "title": "项目仓耗用",
+              "icon": "inventory",
+              "pageId": "UI-078",
+              "path": "/warehouse/issues/consumption",
+              "permission": "inventory.read"
+            },
+            {
+              "id": "page-82",
+              "title": "项目余料退库",
+              "icon": "inventory",
+              "pageId": "UI-082",
+              "path": "/warehouse/issues/returns",
+              "permission": "inventory.read"
+            },
+            {
+              "id": "page-84",
+              "title": "借用与归还",
+              "icon": "inventory",
+              "pageId": "UI-084",
+              "path": "/warehouse/issues/loans",
+              "permission": "inventory.read"
+            }
+          ]
+        },
+        {
+          "id": "warehouse-transfer",
+          "title": "仓间调拨",
+          "icon": "inventory",
+          "children": [
+            {
+              "id": "page-79",
+              "title": "调拨申请",
+              "icon": "inventory",
+              "pageId": "UI-079",
+              "path": "/warehouse/transfers/requests",
+              "permission": "inventory.read"
+            },
+            {
+              "id": "page-80",
+              "title": "调拨出库与在途",
+              "icon": "inventory",
+              "pageId": "UI-080",
+              "path": "/warehouse/transfers/dispatch",
+              "permission": "inventory.read"
+            },
+            {
+              "id": "page-81",
+              "title": "调拨签收",
+              "icon": "inventory",
+              "pageId": "UI-081",
+              "path": "/warehouse/transfers/receipts",
+              "permission": "inventory.read"
+            }
+          ]
+        },
+        {
+          "id": "warehouse-count",
+          "title": "库存盘点",
+          "icon": "inventory",
+          "children": [
+            {
+              "id": "page-85",
+              "title": "盘点计划",
+              "icon": "inventory",
+              "pageId": "UI-085",
+              "path": "/warehouse/counts/plans",
+              "permission": "inventory.read"
+            },
+            {
+              "id": "page-86",
+              "title": "实盘与复盘",
+              "icon": "inventory",
+              "pageId": "UI-086",
+              "path": "/warehouse/counts/results",
+              "permission": "inventory.read"
+            },
+            {
+              "id": "page-87",
+              "title": "盘盈亏与报废",
+              "icon": "inventory",
+              "pageId": "UI-087",
+              "path": "/warehouse/counts/adjustments",
+              "permission": "inventory.read"
+            }
+          ]
+        },
+        {
+          "id": "page-90",
+          "title": "物料成本结转",
+          "icon": "inventory",
+          "pageId": "UI-090",
+          "path": "/warehouse/costs",
+          "permission": "inventory.read"
+        }
+      ]
+    },
+    {
+      "id": "master-data",
+      "title": "基础资料",
+      "icon": "master",
+      "children": [
+        {
+          "id": "page-11",
+          "title": "客户档案",
+          "icon": "master",
+          "pageId": "UI-011",
+          "path": "/master-data/customers",
+          "permission": "dictionary.read"
+        },
+        {
+          "id": "page-12",
+          "title": "供应商与收款账户",
+          "icon": "master",
+          "pageId": "UI-012",
+          "path": "/master-data/suppliers",
+          "permission": "dictionary.read"
+        },
+        {
+          "id": "page-13",
+          "title": "公司银行账户",
+          "icon": "master",
+          "pageId": "UI-013",
+          "path": "/master-data/bank-accounts",
+          "permission": "dictionary.read"
+        },
+        {
+          "id": "page-14",
+          "title": "会计科目",
+          "icon": "master",
+          "pageId": "UI-014",
+          "path": "/master-data/subjects",
+          "permission": "dictionary.read"
+        }
+      ]
+    },
+    {
+      "id": "system",
+      "title": "系统管理",
+      "icon": "settings",
+      "children": [
+        {
+          "id": "page-4",
+          "title": "法人账套与期间",
+          "icon": "settings",
+          "pageId": "UI-004",
+          "path": "/system/entities",
+          "permission": "dictionary.read"
+        },
+        {
+          "id": "page-5",
+          "title": "组织与考勤",
+          "icon": "settings",
+          "pageId": "UI-005",
+          "path": "/system/organization",
+          "permission": "integrations.read"
+        },
+        {
+          "id": "page-6",
+          "title": "角色与数据权限",
+          "icon": "settings",
+          "pageId": "UI-006",
+          "path": "/access",
+          "permission": "access.manage"
+        },
+        {
+          "id": "page-7",
+          "title": "审核规则与审批映射",
+          "icon": "settings",
+          "pageId": "UI-007",
+          "path": "/system/workflows",
+          "permission": "expense.review"
+        },
+        {
+          "id": "page-8",
+          "title": "费用与税率参数",
+          "icon": "settings",
+          "pageId": "UI-008",
+          "path": "/system/parameters",
+          "permission": "dictionary.read"
+        },
+        {
+          "id": "page-9",
+          "title": "钉钉接入",
+          "icon": "settings",
+          "pageId": "UI-009",
+          "path": "/integrations/dingtalk",
+          "permission": "integrations.read"
+        },
+        {
+          "id": "page-10",
+          "title": "操作审计",
+          "icon": "settings",
+          "pageId": "UI-010",
+          "path": "/system/audit",
+          "permission": "access.manage"
+        },
+        {
+          "id": "page-64",
+          "title": "电子档案",
+          "icon": "settings",
+          "pageId": "UI-064",
+          "path": "/system/archives",
+          "permission": "dictionary.read"
+        },
+        {
+          "id": "page-94",
+          "title": "业务字典",
+          "icon": "settings",
+          "pageId": "UI-094",
+          "path": "/settings",
+          "permission": "dictionary.read"
+        },
+        {
+          "id": "page-95",
+          "title": "字典版本与发布",
+          "icon": "settings",
+          "pageId": "UI-095",
+          "path": "/system/dictionary-versions",
+          "permission": "dictionary.read"
+        }
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "id": "UI-002",
+      "path": "/",
+      "title": "我的工作台",
+      "icon": "dashboard",
+      "parents": [
+        {
+          "id": "workspace",
+          "title": "工作台",
+          "path": "/"
+        }
+      ]
+    },
+    {
+      "id": "UI-001",
+      "path": "/boards/overview",
+      "title": "经营总览",
+      "icon": "dashboard",
+      "permission": "dashboard.company",
+      "parents": [
+        {
+          "id": "workspace",
+          "title": "工作台",
+          "path": "/"
+        }
+      ]
+    },
+    {
+      "id": "UI-003",
+      "path": "/workspace/messages",
+      "title": "消息中心",
+      "icon": "dashboard",
+      "parents": [
+        {
+          "id": "workspace",
+          "title": "工作台",
+          "path": "/"
+        }
+      ]
+    },
+    {
+      "id": "UI-015",
+      "path": "/projects",
+      "title": "项目台账",
+      "icon": "project",
+      "permission": "project.read",
+      "parents": [
+        {
+          "id": "projects",
+          "title": "项目管理",
+          "path": "/projects"
+        }
+      ]
+    },
+    {
+      "id": "UI-016",
+      "path": "/projects/profile",
+      "title": "项目档案",
+      "icon": "project",
+      "permission": "project.read",
+      "parents": [
+        {
+          "id": "projects",
+          "title": "项目管理",
+          "path": "/projects"
+        }
+      ]
+    },
+    {
+      "id": "UI-017",
+      "path": "/projects/budgets",
+      "title": "项目预算",
+      "icon": "project",
+      "permission": "project.read",
+      "parents": [
+        {
+          "id": "projects",
+          "title": "项目管理",
+          "path": "/projects"
+        }
+      ]
+    },
+    {
+      "id": "UI-018",
+      "path": "/projects/costs",
+      "title": "成本归集",
+      "icon": "project",
+      "permission": "project.read",
+      "parents": [
+        {
+          "id": "projects",
+          "title": "项目管理",
+          "path": "/projects"
+        }
+      ]
+    },
+    {
+      "id": "UI-019",
+      "path": "/projects/revenue",
+      "title": "收入与验收",
+      "icon": "project",
+      "permission": "project.read",
+      "parents": [
+        {
+          "id": "projects",
+          "title": "项目管理",
+          "path": "/projects"
+        }
+      ]
+    },
+    {
+      "id": "UI-020",
+      "path": "/boards/projects",
+      "title": "项目经营看板",
+      "icon": "project",
+      "permission": "dashboard.project",
+      "parents": [
+        {
+          "id": "projects",
+          "title": "项目管理",
+          "path": "/projects"
+        }
+      ]
+    },
+    {
+      "id": "UI-021",
+      "path": "/projects/allocations",
+      "title": "费用分摊",
+      "icon": "project",
+      "permission": "project.read",
+      "parents": [
+        {
+          "id": "projects",
+          "title": "项目管理",
+          "path": "/projects"
+        }
+      ]
+    },
+    {
+      "id": "UI-022",
+      "path": "/projects/closing",
+      "title": "项目收尾",
+      "icon": "project",
+      "permission": "project.read",
+      "parents": [
+        {
+          "id": "projects",
+          "title": "项目管理",
+          "path": "/projects"
+        }
+      ]
+    },
+    {
+      "id": "UI-093",
+      "path": "/projects/members",
+      "title": "项目阶段与成员",
+      "icon": "project",
+      "permission": "project.read",
+      "parents": [
+        {
+          "id": "projects",
+          "title": "项目管理",
+          "path": "/projects"
+        }
+      ]
+    },
+    {
+      "id": "UI-023",
+      "path": "/contracts/sales",
+      "title": "销售合同",
+      "icon": "contract",
+      "permission": "project.read",
+      "parents": [
+        {
+          "id": "contracts",
+          "title": "合同管理",
+          "path": "/contracts/sales"
+        }
+      ]
+    },
+    {
+      "id": "UI-024",
+      "path": "/contracts/performance",
+      "title": "合同履约",
+      "icon": "contract",
+      "permission": "project.read",
+      "parents": [
+        {
+          "id": "contracts",
+          "title": "合同管理",
+          "path": "/contracts/sales"
+        }
+      ]
+    },
+    {
+      "id": "UI-025",
+      "path": "/contracts/purchase",
+      "title": "采购与分包合同",
+      "icon": "contract",
+      "permission": "project.read",
+      "parents": [
+        {
+          "id": "contracts",
+          "title": "合同管理",
+          "path": "/contracts/sales"
+        }
+      ]
+    },
+    {
+      "id": "UI-026",
+      "path": "/contracts/changes",
+      "title": "合同变更",
+      "icon": "contract",
+      "permission": "project.read",
+      "parents": [
+        {
+          "id": "contracts",
+          "title": "合同管理",
+          "path": "/contracts/sales"
+        }
+      ]
+    },
+    {
+      "id": "UI-027",
+      "path": "/procurement/requests",
+      "title": "采购申请",
+      "icon": "purchase",
+      "permission": "project.read",
+      "parents": [
+        {
+          "id": "procurement",
+          "title": "采购管理",
+          "path": "/procurement/requests"
+        }
+      ]
+    },
+    {
+      "id": "UI-028",
+      "path": "/procurement/orders",
+      "title": "采购订单",
+      "icon": "purchase",
+      "permission": "project.read",
+      "parents": [
+        {
+          "id": "procurement",
+          "title": "采购管理",
+          "path": "/procurement/requests"
+        }
+      ]
+    },
+    {
+      "id": "UI-029",
+      "path": "/procurement/acceptance",
+      "title": "到货与服务验收",
+      "icon": "purchase",
+      "permission": "project.read",
+      "parents": [
+        {
+          "id": "procurement",
+          "title": "采购管理",
+          "path": "/procurement/requests"
+        }
+      ]
+    },
+    {
+      "id": "UI-092",
+      "path": "/procurement/matching",
+      "title": "采购三单匹配",
+      "icon": "purchase",
+      "permission": "project.read",
+      "parents": [
+        {
+          "id": "procurement",
+          "title": "采购管理",
+          "path": "/procurement/requests"
+        }
+      ]
+    },
+    {
+      "id": "UI-030",
+      "path": "/expenses/requests",
+      "title": "费用申请",
+      "icon": "expense",
+      "permission": "expense.read",
+      "parents": [
+        {
+          "id": "expenses",
+          "title": "费用管理",
+          "path": "/expenses/requests"
+        }
+      ]
+    },
+    {
+      "id": "UI-031",
+      "path": "/expenses",
+      "title": "费用报销",
+      "icon": "expense",
+      "permission": "expense.read",
+      "parents": [
+        {
+          "id": "expenses",
+          "title": "费用管理",
+          "path": "/expenses/requests"
+        }
+      ]
+    },
+    {
+      "id": "UI-032",
+      "path": "/expenses/reviews",
+      "title": "报销审核",
+      "icon": "expense",
+      "permission": "expense.read",
+      "parents": [
+        {
+          "id": "expenses",
+          "title": "费用管理",
+          "path": "/expenses/requests"
+        }
+      ]
+    },
+    {
+      "id": "UI-033",
+      "path": "/expenses/advances",
+      "title": "员工借还款",
+      "icon": "expense",
+      "permission": "expense.read",
+      "parents": [
+        {
+          "id": "expenses",
+          "title": "费用管理",
+          "path": "/expenses/requests"
+        }
+      ]
+    },
+    {
+      "id": "UI-034",
+      "path": "/ledger",
+      "title": "应收台账",
+      "icon": "ledger",
+      "permission": "ledger.read",
+      "parents": [
+        {
+          "id": "ledger",
+          "title": "往来管理",
+          "path": "/ledger"
+        },
+        {
+          "id": "receivables",
+          "title": "应收管理",
+          "path": "/ledger"
+        }
+      ]
+    },
+    {
+      "id": "UI-035",
+      "path": "/receivables/receipts",
+      "title": "回款认领",
+      "icon": "ledger",
+      "permission": "ledger.read",
+      "parents": [
+        {
+          "id": "ledger",
+          "title": "往来管理",
+          "path": "/ledger"
+        },
+        {
+          "id": "receivables",
+          "title": "应收管理",
+          "path": "/ledger"
+        }
+      ]
+    },
+    {
+      "id": "UI-036",
+      "path": "/receivables/allocations",
+      "title": "应收核销",
+      "icon": "ledger",
+      "permission": "ledger.read",
+      "parents": [
+        {
+          "id": "ledger",
+          "title": "往来管理",
+          "path": "/ledger"
+        },
+        {
+          "id": "receivables",
+          "title": "应收管理",
+          "path": "/ledger"
+        }
+      ]
+    },
+    {
+      "id": "UI-037",
+      "path": "/receivables/collection",
+      "title": "催收与信用",
+      "icon": "ledger",
+      "permission": "ledger.read",
+      "parents": [
+        {
+          "id": "ledger",
+          "title": "往来管理",
+          "path": "/ledger"
+        },
+        {
+          "id": "receivables",
+          "title": "应收管理",
+          "path": "/ledger"
+        }
+      ]
+    },
+    {
+      "id": "UI-038",
+      "path": "/payables/ledger",
+      "title": "应付台账",
+      "icon": "ledger",
+      "permission": "ledger.read",
+      "parents": [
+        {
+          "id": "ledger",
+          "title": "往来管理",
+          "path": "/ledger"
+        },
+        {
+          "id": "payables",
+          "title": "应付管理",
+          "path": "/payables/ledger"
+        }
+      ]
+    },
+    {
+      "id": "UI-039",
+      "path": "/payables/prepayments",
+      "title": "预付登记",
+      "icon": "ledger",
+      "permission": "ledger.read",
+      "parents": [
+        {
+          "id": "ledger",
+          "title": "往来管理",
+          "path": "/ledger"
+        },
+        {
+          "id": "payables",
+          "title": "应付管理",
+          "path": "/payables/ledger"
+        }
+      ]
+    },
+    {
+      "id": "UI-040",
+      "path": "/payables/allocations",
+      "title": "应付核销",
+      "icon": "ledger",
+      "permission": "ledger.read",
+      "parents": [
+        {
+          "id": "ledger",
+          "title": "往来管理",
+          "path": "/ledger"
+        },
+        {
+          "id": "payables",
+          "title": "应付管理",
+          "path": "/payables/ledger"
+        }
+      ]
+    },
+    {
+      "id": "UI-041",
+      "path": "/ledger/reconciliation",
+      "title": "往来对账",
+      "icon": "ledger",
+      "permission": "ledger.read",
+      "parents": [
+        {
+          "id": "ledger",
+          "title": "往来管理",
+          "path": "/ledger"
+        }
+      ]
+    },
+    {
+      "id": "UI-042",
+      "path": "/treasury/requests",
+      "title": "付款申请",
+      "icon": "treasury",
+      "permission": "treasury.read",
+      "parents": [
+        {
+          "id": "treasury",
+          "title": "资金管理",
+          "path": "/treasury/requests"
+        }
+      ]
+    },
+    {
+      "id": "UI-043",
+      "path": "/treasury",
+      "title": "付款执行",
+      "icon": "treasury",
+      "permission": "treasury.read",
+      "parents": [
+        {
+          "id": "treasury",
+          "title": "资金管理",
+          "path": "/treasury/requests"
+        }
+      ]
+    },
+    {
+      "id": "UI-044",
+      "path": "/treasury/transfers",
+      "title": "转账与退款",
+      "icon": "treasury",
+      "permission": "treasury.read",
+      "parents": [
+        {
+          "id": "treasury",
+          "title": "资金管理",
+          "path": "/treasury/requests"
+        }
+      ]
+    },
+    {
+      "id": "UI-045",
+      "path": "/treasury/statements",
+      "title": "银行流水",
+      "icon": "treasury",
+      "permission": "treasury.read",
+      "parents": [
+        {
+          "id": "treasury",
+          "title": "资金管理",
+          "path": "/treasury/requests"
+        }
+      ]
+    },
+    {
+      "id": "UI-046",
+      "path": "/treasury/plans",
+      "title": "资金计划",
+      "icon": "treasury",
+      "permission": "treasury.read",
+      "parents": [
+        {
+          "id": "treasury",
+          "title": "资金管理",
+          "path": "/treasury/requests"
+        }
+      ]
+    },
+    {
+      "id": "UI-047",
+      "path": "/treasury/reconciliation",
+      "title": "银行余额与对账",
+      "icon": "treasury",
+      "permission": "treasury.read",
+      "parents": [
+        {
+          "id": "treasury",
+          "title": "资金管理",
+          "path": "/treasury/requests"
+        }
+      ]
+    },
+    {
+      "id": "UI-048",
+      "path": "/invoices/requests",
+      "title": "开票申请",
+      "icon": "invoice",
+      "permission": "ledger.read",
+      "parents": [
+        {
+          "id": "invoices",
+          "title": "发票管理",
+          "path": "/invoices/requests"
+        }
+      ]
+    },
+    {
+      "id": "UI-049",
+      "path": "/invoices/sales",
+      "title": "销项发票",
+      "icon": "invoice",
+      "permission": "ledger.read",
+      "parents": [
+        {
+          "id": "invoices",
+          "title": "发票管理",
+          "path": "/invoices/requests"
+        }
+      ]
+    },
+    {
+      "id": "UI-050",
+      "path": "/invoices/purchase",
+      "title": "进项发票",
+      "icon": "invoice",
+      "permission": "ledger.read",
+      "parents": [
+        {
+          "id": "invoices",
+          "title": "发票管理",
+          "path": "/invoices/requests"
+        }
+      ]
+    },
+    {
+      "id": "UI-051",
+      "path": "/accounting/templates",
+      "title": "凭证模板",
+      "icon": "accounting",
+      "permission": "ledger.read",
+      "parents": [
+        {
+          "id": "accounting",
+          "title": "财务核算",
+          "path": "/accounting/templates"
+        }
+      ]
+    },
+    {
+      "id": "UI-052",
+      "path": "/accounting/drafts",
+      "title": "凭证草稿",
+      "icon": "accounting",
+      "permission": "ledger.read",
+      "parents": [
+        {
+          "id": "accounting",
+          "title": "财务核算",
+          "path": "/accounting/templates"
+        }
+      ]
+    },
+    {
+      "id": "UI-053",
+      "path": "/accounting/vouchers",
+      "title": "记账凭证",
+      "icon": "accounting",
+      "permission": "ledger.read",
+      "parents": [
+        {
+          "id": "accounting",
+          "title": "财务核算",
+          "path": "/accounting/templates"
+        }
+      ]
+    },
+    {
+      "id": "UI-054",
+      "path": "/accounting/ledger",
+      "title": "总账与明细账",
+      "icon": "accounting",
+      "permission": "ledger.read",
+      "parents": [
+        {
+          "id": "accounting",
+          "title": "财务核算",
+          "path": "/accounting/templates"
+        }
+      ]
+    },
+    {
+      "id": "UI-055",
+      "path": "/accounting/statements",
+      "title": "财务报表",
+      "icon": "accounting",
+      "permission": "ledger.read",
+      "parents": [
+        {
+          "id": "accounting",
+          "title": "财务核算",
+          "path": "/accounting/templates"
+        }
+      ]
+    },
+    {
+      "id": "UI-056",
+      "path": "/accounting/period-end",
+      "title": "期末处理",
+      "icon": "accounting",
+      "permission": "ledger.read",
+      "parents": [
+        {
+          "id": "accounting",
+          "title": "财务核算",
+          "path": "/accounting/templates"
+        }
+      ]
+    },
+    {
+      "id": "UI-057",
+      "path": "/accounting/closing",
+      "title": "结账控制台",
+      "icon": "accounting",
+      "permission": "ledger.read",
+      "parents": [
+        {
+          "id": "accounting",
+          "title": "财务核算",
+          "path": "/accounting/templates"
+        }
+      ]
+    },
+    {
+      "id": "UI-058",
+      "path": "/assets/cards",
+      "title": "固定资产与人工成本",
+      "icon": "asset",
+      "permission": "inventory.read",
+      "parents": [
+        {
+          "id": "assets",
+          "title": "资产管理",
+          "path": "/assets/cards"
+        }
+      ]
+    },
+    {
+      "id": "UI-091",
+      "path": "/assets/project-equipment",
+      "title": "项目设备台账",
+      "icon": "asset",
+      "permission": "inventory.read",
+      "parents": [
+        {
+          "id": "assets",
+          "title": "资产管理",
+          "path": "/assets/cards"
+        }
+      ]
+    },
+    {
+      "id": "UI-059",
+      "path": "/reports",
+      "title": "经营分析",
+      "icon": "report",
+      "permission": "reports.read",
+      "parents": [
+        {
+          "id": "reports",
+          "title": "报表中心",
+          "path": "/reports"
+        }
+      ]
+    },
+    {
+      "id": "UI-060",
+      "path": "/reports/variance",
+      "title": "预算与成本差异",
+      "icon": "report",
+      "permission": "reports.read",
+      "parents": [
+        {
+          "id": "reports",
+          "title": "报表中心",
+          "path": "/reports"
+        }
+      ]
+    },
+    {
+      "id": "UI-061",
+      "path": "/tax/policies",
+      "title": "税种与政策",
+      "icon": "tax",
+      "permission": "ledger.read",
+      "parents": [
+        {
+          "id": "tax",
+          "title": "税务管理",
+          "path": "/tax/policies"
+        }
+      ]
+    },
+    {
+      "id": "UI-062",
+      "path": "/tax/declarations",
+      "title": "税务测算与申报",
+      "icon": "tax",
+      "permission": "ledger.read",
+      "parents": [
+        {
+          "id": "tax",
+          "title": "税务管理",
+          "path": "/tax/policies"
+        }
+      ]
+    },
+    {
+      "id": "UI-063",
+      "path": "/tax/payments",
+      "title": "完税与税会差异",
+      "icon": "tax",
+      "permission": "ledger.read",
+      "parents": [
+        {
+          "id": "tax",
+          "title": "税务管理",
+          "path": "/tax/policies"
+        }
+      ]
+    },
+    {
+      "id": "UI-065",
+      "path": "/warehouse/master/warehouses",
+      "title": "仓库档案",
+      "icon": "inventory",
+      "permission": "inventory.read",
+      "parents": [
+        {
+          "id": "warehouse",
+          "title": "仓储管理",
+          "path": "/warehouse/master/warehouses"
+        },
+        {
+          "id": "warehouse-master",
+          "title": "仓储档案",
+          "path": "/warehouse/master/warehouses"
+        }
+      ]
+    },
+    {
+      "id": "UI-066",
+      "path": "/warehouse/master/locations",
+      "title": "库区与库位",
+      "icon": "inventory",
+      "permission": "inventory.read",
+      "parents": [
+        {
+          "id": "warehouse",
+          "title": "仓储管理",
+          "path": "/warehouse/master/warehouses"
+        },
+        {
+          "id": "warehouse-master",
+          "title": "仓储档案",
+          "path": "/warehouse/master/warehouses"
+        }
+      ]
+    },
+    {
+      "id": "UI-067",
+      "path": "/warehouse/master/materials",
+      "title": "物料档案",
+      "icon": "inventory",
+      "permission": "inventory.read",
+      "parents": [
+        {
+          "id": "warehouse",
+          "title": "仓储管理",
+          "path": "/warehouse/master/warehouses"
+        },
+        {
+          "id": "warehouse-master",
+          "title": "仓储档案",
+          "path": "/warehouse/master/warehouses"
+        }
+      ]
+    },
+    {
+      "id": "UI-068",
+      "path": "/warehouse/master/units",
+      "title": "单位与条码",
+      "icon": "inventory",
+      "permission": "inventory.read",
+      "parents": [
+        {
+          "id": "warehouse",
+          "title": "仓储管理",
+          "path": "/warehouse/master/warehouses"
+        },
+        {
+          "id": "warehouse-master",
+          "title": "仓储档案",
+          "path": "/warehouse/master/warehouses"
+        }
+      ]
+    },
+    {
+      "id": "UI-069",
+      "path": "/warehouse/master/prices",
+      "title": "供应商物料价目",
+      "icon": "inventory",
+      "permission": "inventory.read",
+      "parents": [
+        {
+          "id": "warehouse",
+          "title": "仓储管理",
+          "path": "/warehouse/master/warehouses"
+        },
+        {
+          "id": "warehouse-master",
+          "title": "仓储档案",
+          "path": "/warehouse/master/warehouses"
+        }
+      ]
+    },
+    {
+      "id": "UI-070",
+      "path": "/warehouse/inbound/inspection",
+      "title": "到货与质检",
+      "icon": "inventory",
+      "permission": "inventory.read",
+      "parents": [
+        {
+          "id": "warehouse",
+          "title": "仓储管理",
+          "path": "/warehouse/master/warehouses"
+        },
+        {
+          "id": "warehouse-inbound",
+          "title": "入库管理",
+          "path": "/warehouse/inbound/inspection"
+        }
+      ]
+    },
+    {
+      "id": "UI-071",
+      "path": "/warehouse/inbound/purchase",
+      "title": "采购入库",
+      "icon": "inventory",
+      "permission": "inventory.read",
+      "parents": [
+        {
+          "id": "warehouse",
+          "title": "仓储管理",
+          "path": "/warehouse/master/warehouses"
+        },
+        {
+          "id": "warehouse-inbound",
+          "title": "入库管理",
+          "path": "/warehouse/inbound/inspection"
+        }
+      ]
+    },
+    {
+      "id": "UI-072",
+      "path": "/warehouse/inbound/other",
+      "title": "其他入库",
+      "icon": "inventory",
+      "permission": "inventory.read",
+      "parents": [
+        {
+          "id": "warehouse",
+          "title": "仓储管理",
+          "path": "/warehouse/master/warehouses"
+        },
+        {
+          "id": "warehouse-inbound",
+          "title": "入库管理",
+          "path": "/warehouse/inbound/inspection"
+        }
+      ]
+    },
+    {
+      "id": "UI-083",
+      "path": "/warehouse/inbound/returns",
+      "title": "采购退货",
+      "icon": "inventory",
+      "permission": "inventory.read",
+      "parents": [
+        {
+          "id": "warehouse",
+          "title": "仓储管理",
+          "path": "/warehouse/master/warehouses"
+        },
+        {
+          "id": "warehouse-inbound",
+          "title": "入库管理",
+          "path": "/warehouse/inbound/inspection"
+        }
+      ]
+    },
+    {
+      "id": "UI-073",
+      "path": "/inventory",
+      "title": "库存余额",
+      "icon": "inventory",
+      "permission": "inventory.read",
+      "parents": [
+        {
+          "id": "warehouse",
+          "title": "仓储管理",
+          "path": "/warehouse/master/warehouses"
+        },
+        {
+          "id": "warehouse-stock",
+          "title": "库存台账",
+          "path": "/inventory"
+        }
+      ]
+    },
+    {
+      "id": "UI-074",
+      "path": "/warehouse/stock/batches",
+      "title": "批次与序列号",
+      "icon": "inventory",
+      "permission": "inventory.read",
+      "parents": [
+        {
+          "id": "warehouse",
+          "title": "仓储管理",
+          "path": "/warehouse/master/warehouses"
+        },
+        {
+          "id": "warehouse-stock",
+          "title": "库存台账",
+          "path": "/inventory"
+        }
+      ]
+    },
+    {
+      "id": "UI-088",
+      "path": "/warehouse/stock/warnings",
+      "title": "库存预警",
+      "icon": "inventory",
+      "permission": "inventory.read",
+      "parents": [
+        {
+          "id": "warehouse",
+          "title": "仓储管理",
+          "path": "/warehouse/master/warehouses"
+        },
+        {
+          "id": "warehouse-stock",
+          "title": "库存台账",
+          "path": "/inventory"
+        }
+      ]
+    },
+    {
+      "id": "UI-089",
+      "path": "/warehouse/stock/movements",
+      "title": "收发存与追溯",
+      "icon": "inventory",
+      "permission": "inventory.read",
+      "parents": [
+        {
+          "id": "warehouse",
+          "title": "仓储管理",
+          "path": "/warehouse/master/warehouses"
+        },
+        {
+          "id": "warehouse-stock",
+          "title": "库存台账",
+          "path": "/inventory"
+        }
+      ]
+    },
+    {
+      "id": "UI-075",
+      "path": "/warehouse/issues/plans",
+      "title": "项目备料计划",
+      "icon": "inventory",
+      "permission": "inventory.read",
+      "parents": [
+        {
+          "id": "warehouse",
+          "title": "仓储管理",
+          "path": "/warehouse/master/warehouses"
+        },
+        {
+          "id": "warehouse-issue",
+          "title": "领用与借还",
+          "path": "/warehouse/issues/plans"
+        }
+      ]
+    },
+    {
+      "id": "UI-076",
+      "path": "/warehouse/issues/requests",
+      "title": "领用申请",
+      "icon": "inventory",
+      "permission": "inventory.read",
+      "parents": [
+        {
+          "id": "warehouse",
+          "title": "仓储管理",
+          "path": "/warehouse/master/warehouses"
+        },
+        {
+          "id": "warehouse-issue",
+          "title": "领用与借还",
+          "path": "/warehouse/issues/plans"
+        }
+      ]
+    },
+    {
+      "id": "UI-077",
+      "path": "/warehouse/issues/company",
+      "title": "公司仓领用出库",
+      "icon": "inventory",
+      "permission": "inventory.read",
+      "parents": [
+        {
+          "id": "warehouse",
+          "title": "仓储管理",
+          "path": "/warehouse/master/warehouses"
+        },
+        {
+          "id": "warehouse-issue",
+          "title": "领用与借还",
+          "path": "/warehouse/issues/plans"
+        }
+      ]
+    },
+    {
+      "id": "UI-078",
+      "path": "/warehouse/issues/consumption",
+      "title": "项目仓耗用",
+      "icon": "inventory",
+      "permission": "inventory.read",
+      "parents": [
+        {
+          "id": "warehouse",
+          "title": "仓储管理",
+          "path": "/warehouse/master/warehouses"
+        },
+        {
+          "id": "warehouse-issue",
+          "title": "领用与借还",
+          "path": "/warehouse/issues/plans"
+        }
+      ]
+    },
+    {
+      "id": "UI-082",
+      "path": "/warehouse/issues/returns",
+      "title": "项目余料退库",
+      "icon": "inventory",
+      "permission": "inventory.read",
+      "parents": [
+        {
+          "id": "warehouse",
+          "title": "仓储管理",
+          "path": "/warehouse/master/warehouses"
+        },
+        {
+          "id": "warehouse-issue",
+          "title": "领用与借还",
+          "path": "/warehouse/issues/plans"
+        }
+      ]
+    },
+    {
+      "id": "UI-084",
+      "path": "/warehouse/issues/loans",
+      "title": "借用与归还",
+      "icon": "inventory",
+      "permission": "inventory.read",
+      "parents": [
+        {
+          "id": "warehouse",
+          "title": "仓储管理",
+          "path": "/warehouse/master/warehouses"
+        },
+        {
+          "id": "warehouse-issue",
+          "title": "领用与借还",
+          "path": "/warehouse/issues/plans"
+        }
+      ]
+    },
+    {
+      "id": "UI-079",
+      "path": "/warehouse/transfers/requests",
+      "title": "调拨申请",
+      "icon": "inventory",
+      "permission": "inventory.read",
+      "parents": [
+        {
+          "id": "warehouse",
+          "title": "仓储管理",
+          "path": "/warehouse/master/warehouses"
+        },
+        {
+          "id": "warehouse-transfer",
+          "title": "仓间调拨",
+          "path": "/warehouse/transfers/requests"
+        }
+      ]
+    },
+    {
+      "id": "UI-080",
+      "path": "/warehouse/transfers/dispatch",
+      "title": "调拨出库与在途",
+      "icon": "inventory",
+      "permission": "inventory.read",
+      "parents": [
+        {
+          "id": "warehouse",
+          "title": "仓储管理",
+          "path": "/warehouse/master/warehouses"
+        },
+        {
+          "id": "warehouse-transfer",
+          "title": "仓间调拨",
+          "path": "/warehouse/transfers/requests"
+        }
+      ]
+    },
+    {
+      "id": "UI-081",
+      "path": "/warehouse/transfers/receipts",
+      "title": "调拨签收",
+      "icon": "inventory",
+      "permission": "inventory.read",
+      "parents": [
+        {
+          "id": "warehouse",
+          "title": "仓储管理",
+          "path": "/warehouse/master/warehouses"
+        },
+        {
+          "id": "warehouse-transfer",
+          "title": "仓间调拨",
+          "path": "/warehouse/transfers/requests"
+        }
+      ]
+    },
+    {
+      "id": "UI-085",
+      "path": "/warehouse/counts/plans",
+      "title": "盘点计划",
+      "icon": "inventory",
+      "permission": "inventory.read",
+      "parents": [
+        {
+          "id": "warehouse",
+          "title": "仓储管理",
+          "path": "/warehouse/master/warehouses"
+        },
+        {
+          "id": "warehouse-count",
+          "title": "库存盘点",
+          "path": "/warehouse/counts/plans"
+        }
+      ]
+    },
+    {
+      "id": "UI-086",
+      "path": "/warehouse/counts/results",
+      "title": "实盘与复盘",
+      "icon": "inventory",
+      "permission": "inventory.read",
+      "parents": [
+        {
+          "id": "warehouse",
+          "title": "仓储管理",
+          "path": "/warehouse/master/warehouses"
+        },
+        {
+          "id": "warehouse-count",
+          "title": "库存盘点",
+          "path": "/warehouse/counts/plans"
+        }
+      ]
+    },
+    {
+      "id": "UI-087",
+      "path": "/warehouse/counts/adjustments",
+      "title": "盘盈亏与报废",
+      "icon": "inventory",
+      "permission": "inventory.read",
+      "parents": [
+        {
+          "id": "warehouse",
+          "title": "仓储管理",
+          "path": "/warehouse/master/warehouses"
+        },
+        {
+          "id": "warehouse-count",
+          "title": "库存盘点",
+          "path": "/warehouse/counts/plans"
+        }
+      ]
+    },
+    {
+      "id": "UI-090",
+      "path": "/warehouse/costs",
+      "title": "物料成本结转",
+      "icon": "inventory",
+      "permission": "inventory.read",
+      "parents": [
+        {
+          "id": "warehouse",
+          "title": "仓储管理",
+          "path": "/warehouse/master/warehouses"
+        }
+      ]
+    },
+    {
+      "id": "UI-011",
+      "path": "/master-data/customers",
+      "title": "客户档案",
+      "icon": "master",
+      "permission": "dictionary.read",
+      "parents": [
+        {
+          "id": "master-data",
+          "title": "基础资料",
+          "path": "/master-data/customers"
+        }
+      ]
+    },
+    {
+      "id": "UI-012",
+      "path": "/master-data/suppliers",
+      "title": "供应商与收款账户",
+      "icon": "master",
+      "permission": "dictionary.read",
+      "parents": [
+        {
+          "id": "master-data",
+          "title": "基础资料",
+          "path": "/master-data/customers"
+        }
+      ]
+    },
+    {
+      "id": "UI-013",
+      "path": "/master-data/bank-accounts",
+      "title": "公司银行账户",
+      "icon": "master",
+      "permission": "dictionary.read",
+      "parents": [
+        {
+          "id": "master-data",
+          "title": "基础资料",
+          "path": "/master-data/customers"
+        }
+      ]
+    },
+    {
+      "id": "UI-014",
+      "path": "/master-data/subjects",
+      "title": "会计科目",
+      "icon": "master",
+      "permission": "dictionary.read",
+      "parents": [
+        {
+          "id": "master-data",
+          "title": "基础资料",
+          "path": "/master-data/customers"
+        }
+      ]
+    },
+    {
+      "id": "UI-004",
+      "path": "/system/entities",
+      "title": "法人账套与期间",
+      "icon": "settings",
+      "permission": "dictionary.read",
+      "parents": [
+        {
+          "id": "system",
+          "title": "系统管理",
+          "path": "/system/entities"
+        }
+      ]
+    },
+    {
+      "id": "UI-005",
+      "path": "/system/organization",
+      "title": "组织与考勤",
+      "icon": "settings",
+      "permission": "integrations.read",
+      "parents": [
+        {
+          "id": "system",
+          "title": "系统管理",
+          "path": "/system/entities"
+        }
+      ]
+    },
+    {
+      "id": "UI-006",
+      "path": "/access",
+      "title": "角色与数据权限",
+      "icon": "settings",
+      "permission": "access.manage",
+      "parents": [
+        {
+          "id": "system",
+          "title": "系统管理",
+          "path": "/system/entities"
+        }
+      ]
+    },
+    {
+      "id": "UI-007",
+      "path": "/system/workflows",
+      "title": "审核规则与审批映射",
+      "icon": "settings",
+      "permission": "expense.review",
+      "parents": [
+        {
+          "id": "system",
+          "title": "系统管理",
+          "path": "/system/entities"
+        }
+      ]
+    },
+    {
+      "id": "UI-008",
+      "path": "/system/parameters",
+      "title": "费用与税率参数",
+      "icon": "settings",
+      "permission": "dictionary.read",
+      "parents": [
+        {
+          "id": "system",
+          "title": "系统管理",
+          "path": "/system/entities"
+        }
+      ]
+    },
+    {
+      "id": "UI-009",
+      "path": "/integrations/dingtalk",
+      "title": "钉钉接入",
+      "icon": "settings",
+      "permission": "integrations.read",
+      "parents": [
+        {
+          "id": "system",
+          "title": "系统管理",
+          "path": "/system/entities"
+        }
+      ]
+    },
+    {
+      "id": "UI-010",
+      "path": "/system/audit",
+      "title": "操作审计",
+      "icon": "settings",
+      "permission": "access.manage",
+      "parents": [
+        {
+          "id": "system",
+          "title": "系统管理",
+          "path": "/system/entities"
+        }
+      ]
+    },
+    {
+      "id": "UI-064",
+      "path": "/system/archives",
+      "title": "电子档案",
+      "icon": "settings",
+      "permission": "dictionary.read",
+      "parents": [
+        {
+          "id": "system",
+          "title": "系统管理",
+          "path": "/system/entities"
+        }
+      ]
+    },
+    {
+      "id": "UI-094",
+      "path": "/settings",
+      "title": "业务字典",
+      "icon": "settings",
+      "permission": "dictionary.read",
+      "parents": [
+        {
+          "id": "system",
+          "title": "系统管理",
+          "path": "/system/entities"
+        }
+      ]
+    },
+    {
+      "id": "UI-095",
+      "path": "/system/dictionary-versions",
+      "title": "字典版本与发布",
+      "icon": "settings",
+      "permission": "dictionary.read",
+      "parents": [
+        {
+          "id": "system",
+          "title": "系统管理",
+          "path": "/system/entities"
+        }
+      ]
+    }
+  ]
+}

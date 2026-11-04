@@ -1,0 +1,32 @@
+server:
+  address: ${SERVER_ADDRESS:127.0.0.1}
+  port: ${SERVER_PORT:8080}
+  servlet:
+    session:
+      timeout: 30m
+      cookie:
+        http-only: true
+        same-site: lax
+        secure: ${COOKIE_SECURE:true}
+spring:
+  application:
+    name: leadflight-finance
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://127.0.0.1:55432/lingfei}
+    username: ${DB_USER:lingfei_app}
+    password: ${DB_PASSWORD}
+    hikari:
+      maximum-pool-size: 10
+  jackson:
+    deserialization:
+      fail-on-unknown-properties: true
+  flyway:
+    enabled: true
+mybatis:
+  mapper-locations: classpath:mapper/*.xml
+  configuration:
+    map-underscore-to-camel-case: true
+app:
+  bootstrap:
+    enabled: ${BOOTSTRAP_ENABLED:false}
+    password: ${BOOTSTRAP_PASSWORD:}

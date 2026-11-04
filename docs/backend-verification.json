@@ -1,0 +1,81 @@
+{
+  "verifiedAt": "2026-11-04T07:26:53.451414+00:00",
+  "requirementsVersion": "V1.4",
+  "implementedPages": [
+    "UI-002",
+    "UI-015"
+  ],
+  "backendHttp": {
+    "verifiedAt": "2026-11-04T07:16:16.218Z",
+    "checks": 113,
+    "base": "http://127.0.0.1:18080",
+    "database": "lingfei_test",
+    "projectId": "96d374a0-ab4a-4cfe-a107-ac3e74102c1b",
+    "preferenceRevision": 12,
+    "run": "it472776538358",
+    "coverage": [
+      "session login/logout",
+      "CSRF",
+      "tenant/entity/project isolation",
+      "dynamic disabled account",
+      "decimal precision",
+      "create idempotency and concurrent replay",
+      "project CAS and independent approval",
+      "transactional audit/rollback",
+      "server sort and pagination 10/20/50/100",
+      "personal table metadata/preferences and concurrent CAS"
+    ],
+    "limitations": [
+      "Local PostgreSQL and HTTP only",
+      "No DingTalk or live external service",
+      "Other finance modules not implemented"
+    ],
+    "serverRestartPersistenceVerifiedAt": "2026-11-04T07:17:46.100Z"
+  },
+  "frontendUnit": {
+    "passed": 49,
+    "files": 5
+  },
+  "previewBrowser": {
+    "startTime": "2026-11-04T07:16:12.507Z",
+    "duration": 329783.444,
+    "expected": 25,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "connectedBrowser": {
+    "startTime": "2026-11-04T07:25:25.696Z",
+    "duration": 25120.102000000003,
+    "expected": 4,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "canonicalPagesVisited": 95,
+  "builds": {
+    "backendJava21Package": "passed",
+    "frontendTypeCheckAndPreviewBuild": "passed",
+    "frontendApiBuild": "passed"
+  },
+  "backendJarSha256": "9a457ec10120e214a6454bf7a45734cef8a3e88f5cf8426dec273e4a1078f6ab",
+  "logoSha256": "ccaa1fd8219891b004116af35a6760e7ab560e05f6854d745697d9c6d8f49221",
+  "localStartup": {
+    "preview": "http://127.0.0.1:5173",
+    "connectedUi": "http://127.0.0.1:5174",
+    "backend": "http://127.0.0.1:8080",
+    "developmentProjectCount": 0,
+    "developmentTablePreferenceRevision": 0
+  },
+  "boundaries": [
+    "Local development and isolated PostgreSQL integration testing only",
+    "No production deployment or backup/recovery acceptance",
+    "Expense, inventory, accounting, imports, attachments and DingTalk backend remain pending"
+  ],
+  "screenshots": [
+    "screenshots/25-backend-project.png",
+    "screenshots/26-backend-home.png"
+  ],
+  "generatedReportsDoNotReloadPage": "passed",
+  "finalFrontendTypeCheck": "passed"
+}

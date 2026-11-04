@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "https://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="cn.leadflight.finance.project.ProjectMapper">
+ <sql id="columns">p.id,p.tenant_id,p.legal_entity_id,p.code,p.name,p.customer,p.owner_id,u.name AS owner_name,p.category,p.description,p.status,p.budget,p.estimated_revenue,p.estimated_cost,p.start_date,p.end_date,p.creator_id,p.submitted_by,p.reviewed_by,p.review_note,p.revision,p.created_at,p.updated_at</sql>
+ <sql id="scope">
+ p.tenant_id=#{a.tenantId} AND p.legal_entity_id IN <foreach collection="a.entityIds" item="e" open="(" separator="," close=")">#{e}</foreach>
+ AND (#{a.allProjects} OR p.creator_id=#{a.userId} OR EXISTS(SELECT 1 FROM project_member m WHERE m.project_id=p.id AND m.tenant_id=p.tenant_id AND m.user_id=#{a.userId}))
+ </sql>
+ <sql id="filters">
+ <include refid="scope"/>
+ <if test="q.keyword != null and q.keyword != ''">AND POSITION(lower(#{q.keyword}) IN lower(p.code||p.name))&gt;0</if>
+ <if test="q.entityId != null and q.entityId != ''">AND p.legal_entity_id=#{q.entityId}</if>
+ <if test="q.ownerId != null and q.ownerId != ''">AND p.owner_id=#{q.ownerId}</if>
+ <if test="q.category != null and q.category != ''">AND p.category=#{q.category}</if>
+ <if test="q.status != null and q.status != ''">AND p.status=#{q.status}</if>
+ <if test="q.from != null">AND p.end_date&gt;=#{q.from}</if><if test="q.to != null">AND p.start_date&lt;=#{q.to}</if>
+ </sql>
+ <select id="list" resultType="cn.leadflight.finance.project.ProjectModels$Row">
+ SELECT <include refid="columns"/> FROM project p JOIN app_user u ON u.id=p.owner_id AND u.tenant_id=p.tenant_id WHERE <include refid="filters"/>
+ ORDER BY <choose>
+ <when test="q.sortField == 'name'">p.name</when><when test="q.sortField == 'code'">p.code</when><when test="q.sortField == 'owner'">u.name</when><when test="q.sortField == 'startDate'">p.start_date</when><when test="q.sortField == 'budget'">p.budget</when><when test="q.sortField == 'estimatedProfit'">(p.estimated_revenue-p.estimated_cost)</when><when test="q.sortField == 'status'">p.status</when><otherwise>p.updated_at</otherwise>
+ </choose> <choose><when test="q.sortOrder == 'asc'">ASC</when><otherwise>DESC</otherwise></choose> NULLS LAST,p.id ASC LIMIT #{q.pageSize} OFFSET #{offset}
+ </select>
+ <select id="count" resultType="long">SELECT count(*) FROM project p WHERE <include refid="filters"/></select>
+ <select id="summary" resultType="map">SELECT count(*) FILTER(WHERE p.creator_id=#{a.userId}) AS "createdCount",count(*) FILTER(WHERE p.creator_id=#{a.userId} AND p.status IN('DRAFT','RETURNED')) AS "draftCount",count(*) FILTER(WHERE #{review} AND p.status='PENDING' AND p.creator_id&lt;&gt;#{a.userId} AND p.submitted_by&lt;&gt;#{a.userId}) AS "reviewCount",coalesce(sum(p.budget) FILTER(WHERE p.creator_id=#{a.userId}),0)::text AS "budgetAmount" FROM project p WHERE <include refid="scope"/></select>
+ <sql id="taskFilter"><include refid="scope"/> AND ((#{write} AND p.creator_id=#{a.userId} AND p.status IN('DRAFT','RETURNED')) OR (#{review} AND p.status='PENDING' AND p.creator_id&lt;&gt;#{a.userId} AND p.submitted_by&lt;&gt;#{a.userId}))</sql>
+ <select id="tasks" resultType="cn.leadflight.finance.project.ProjectModels$Row">SELECT <include refid="columns"/> FROM project p JOIN app_user u ON u.id=p.owner_id AND u.tenant_id=p.tenant_id WHERE <include refid="taskFilter"/> ORDER BY p.updated_at DESC,p.id ASC LIMIT #{limit} OFFSET #{offset}</select>
+ <select id="taskCount" resultType="long">SELECT count(*) FROM project p WHERE <include refid="taskFilter"/></select>
+ <select id="find" resultType="cn.leadflight.finance.project.ProjectModels$Row">SELECT <include refid="columns"/> FROM project p JOIN app_user u ON u.id=p.owner_id AND u.tenant_id=p.tenant_id WHERE <include refid="scope"/> AND p.id=#{id}<if test="lock"> FOR UPDATE OF p</if></select>
+ <insert id="insert">INSERT INTO project(id,tenant_id,legal_entity_id,code,name,customer,owner_id,category,description,status,budget,estimated_revenue,estimated_cost,start_date,end_date,creator_id) VALUES(#{id},#{tenantId},#{entityId},#{code},#{name},#{customer},#{ownerId},#{category},#{description},'DRAFT',#{budget},#{estimatedRevenue},#{estimatedCost},#{startDate},#{endDate},#{creatorId})</insert>
+ <update id="update">UPDATE project SET code=#{code},name=#{name},customer=#{customer},owner_id=#{ownerId},category=#{category},description=#{description},budget=#{budget},estimated_revenue=#{estimatedRevenue},estimated_cost=#{estimatedCost},start_date=#{startDate},end_date=#{endDate},revision=revision+1,updated_at=now() WHERE id=#{id} AND tenant_id=#{tenantId} AND revision=#{revision}</update>
+</mapper>

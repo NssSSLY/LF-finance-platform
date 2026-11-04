@@ -1,0 +1,158 @@
+{
+  "stage": "Compact stable query layout and personal sortable resizable table columns",
+  "verified_at": "2026-11-04T11:29:37+08:00",
+  "main_pages": 95,
+  "specification_page_ids": 95,
+  "scope_note": "Frontend business interfaces; browser-local data. Server workflows and external integrations are not complete.",
+  "build": "passed: vue-tsc --noEmit and vite build",
+  "unit_tests": {
+    "passed": 49,
+    "failed": 0,
+    "files": 5
+  },
+  "browser_tests": {
+    "checks_passed": 25,
+    "unresolved_failures": 0,
+    "browser": "Microsoft Edge headless",
+    "desktop_viewport": "1440x1050",
+    "mobile_viewport": "390x844",
+    "all_95_pages_traversed": true,
+    "workspace_checks": 7,
+    "existing_business_checks": 11,
+    "execution_note": "Final complete run: 25 browser tests passed, including all 95 business routes, 125-record pagination, full-result sorting, sidebar layout stability, resize/order/visibility/pin persistence and account isolation.",
+    "layout_and_workbench_checks": 4,
+    "column_preferences_checks": 3
+  },
+  "dependencies": {
+    "@lucide/vue": "1.67.0",
+    "echarts": "6.1.0",
+    "element-plus": "2.14.7",
+    "exceljs": "4.4.0",
+    "pinia": "4.1.0",
+    "vue": "3.5.44",
+    "vue-router": "5.4.0"
+  },
+  "dependency_overrides": {
+    "uuid": "11.1.1"
+  },
+  "dependency_audit": {
+    "moderate": 8,
+    "high": 0,
+    "critical": 0,
+    "details": "docs/dependency-audit.json",
+    "note": "ExcelJS transitive glob/minimatch chain remains; incompatible minimatch override was withdrawn."
+  },
+  "preview_url": "http://127.0.0.1:5173/",
+  "default_persona": "u-platform (finance manager + system administration + warehouse; no treasury confirmation)",
+  "screenshots": [
+    "docs/screenshots/20-modular-workbench.png",
+    "docs/screenshots/23-column-settings.png",
+    "docs/screenshots/24-compact-query.png"
+  ],
+  "import_templates": [
+    "projects",
+    "expenses",
+    "ledger-receivable",
+    "ledger-payable",
+    "stock",
+    "bank",
+    "dictionary"
+  ],
+  "source_backup": "backups/frontend-before-column-preferences-20261104-110604.zip",
+  "original_word_modified": false,
+  "backend_connected": false,
+  "production_authentication_implemented": false,
+  "live_dingtalk_tested": false,
+  "bank_connected": false,
+  "data_mode": "Browser-local business records, fixture examples and file operations. No external business writes.",
+  "specialized_business_pages": 12,
+  "schema_based_business_pages": 83,
+  "menu_categories": 15,
+  "workspace_interactions": [
+    "hierarchical menu and nested hover popup",
+    "collapsible icon sidebar",
+    "clickable breadcrumbs",
+    "tab switching and cached query state",
+    "refresh current tab",
+    "close current/other/all/left/right tabs",
+    "context menu on background tabs",
+    "restore tabs within browser session",
+    "mobile navigation and forms"
+  ],
+  "specification_source": {
+    "sha256": "447baefd7dbaf84a4978c0ed478e7c1eb151201bebbe140b2cae6e95fb8e5dd4",
+    "word_modified": false,
+    "pages": 95,
+    "filters": 435,
+    "columns": 642,
+    "form_fields": 650,
+    "actions": 538
+  },
+  "pagination": {
+    "default": 10,
+    "sizes": [
+      10,
+      20,
+      50,
+      100
+    ],
+    "large_fixture_records": 125,
+    "scope": "Business list tables and workbench reminder/activity modules. Editable document line items remain within their forms."
+  },
+  "scroll_layout": {
+    "fixed_navigation": true,
+    "fixed_primary_table_header": true,
+    "visible_table_pagination": true,
+    "responsive_footer_height": true,
+    "fixed_dialog_header_and_actions": true,
+    "dialog_content_scrolls": true,
+    "main_content_handles_small_viewports": true,
+    "table_density": [
+      "compact",
+      "standard",
+      "comfortable"
+    ]
+  },
+  "personal_workbench": {
+    "metrics": 4,
+    "modules": [
+      "待办提醒",
+      "常用功能",
+      "我发起的",
+      "最近访问"
+    ],
+    "shortcut_count": 6,
+    "recent_count": 5,
+    "usage_per_user": true,
+    "authorized_menu_filtering": true,
+    "usage_storage": "lingfei-menu-usage-v1"
+  },
+  "query_layout": {
+    "normal_width_px": 180,
+    "date_range_width_px": 280,
+    "button_order": [
+      "business actions",
+      "search",
+      "reset"
+    ],
+    "wrap_rule": "Search/reset stay with filters at right; business actions use the next right-aligned row when all controls cannot fit."
+  },
+  "personal_table_preferences": {
+    "storage": "lingfei-personal-table-layouts-v1",
+    "scope": "account and stable page/table key",
+    "sorting": "complete result before pagination; exact decimal comparison; nulls last",
+    "columns": [
+      "stable keys",
+      "width drag",
+      "order drag and move buttons",
+      "visibility",
+      "left/right pins",
+      "reset defaults"
+    ],
+    "backend_connected": false,
+    "cross_device_restoration_implemented": false
+  },
+  "requirements_version": "V1.4",
+  "requirements_document": "docs/公司财务业务一体化系统_开发与前端页面流程完整规范_V1.4.docx",
+  "requirements_added_chapter": 45
+}

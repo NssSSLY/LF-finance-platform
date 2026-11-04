@@ -1,0 +1,95 @@
+{
+  "verifiedAt": "2026-11-04T08:45:14.152133+00:00",
+  "warehousePages": [
+    "UI-065",
+    "UI-067",
+    "UI-071",
+    "UI-073",
+    "UI-077",
+    "UI-078",
+    "UI-082",
+    "UI-089",
+    "UI-090"
+  ],
+  "inventoryChecks": {
+    "verifiedAt": "2026-11-04T08:39:16.347Z",
+    "checks": 213,
+    "database": "lingfei_test",
+    "warehouseId": "14d22261-5c7c-47a2-8ddc-7769a248ace3",
+    "projectWarehouseId": "4f710ee6-cb5b-4d0e-b0e3-e7661063c99a",
+    "materialId": "dfd91aa7-95b6-4e1d-a403-6e9ed05e3138",
+    "projectId": "1006c888-a605-4344-9f8d-6459924b99e4",
+    "receiptId": "b62d40d5-1cb9-4d43-9473-9756ede20187",
+    "issueId": "622fa639-6782-443f-b8ce-0915e4b36148",
+    "returnId": "28134e92-3030-47f2-888d-8b6861887ddd",
+    "run": "invc99a48c5c8",
+    "coverage": [
+      "permissions and warehouse scope",
+      "draft/independent approval/post",
+      "idempotent create and post",
+      "available/reserved/frozen stock",
+      "concurrent issue reservations",
+      "batch weighted average and decimal precision",
+      "original-cost partial returns",
+      "transactional stock/movement/cost rollback",
+      "project material costs",
+      "historical inventory",
+      "server pagination and sorting",
+      "all warehouse page metadata and personal headers",
+      "ledger-to-balance equality"
+    ],
+    "limitations": [
+      "No DingTalk",
+      "No transfers, loans, counts, equipment delivery or general ledger posting"
+    ],
+    "serverRestartPersistenceVerifiedAt": "2026-11-04T08:45:03.271Z"
+  },
+  "projectRegressionChecks": 113,
+  "frontendUnit": {
+    "passed": 53,
+    "files": 6
+  },
+  "connectedBrowser": {
+    "startTime": "2026-11-04T08:39:41.393Z",
+    "duration": 80692.003,
+    "expected": 6,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "previewRegression": {
+    "startTime": "2026-11-04T08:29:37.939Z",
+    "duration": 36609.172,
+    "expected": 5,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "migration": {
+    "schemaVersion": "2",
+    "originalProjectsPreserved": true,
+    "originalUsersPreserved": true,
+    "originalPreferencesPreserved": true,
+    "developmentInventoryDocuments": 0,
+    "backupSha256": "4271b6394fcc19f35ec1a29f3dc805a86cfdd8073176d4fabe38542a5e0ede2c"
+  },
+  "builds": {
+    "backendJava21": "passed",
+    "frontendPreview": "passed",
+    "frontendBackendEnabled": "passed",
+    "typescript": "passed"
+  },
+  "backendJarSha256": "ef8d2a1edb219f4eb866db066c571c71452d7380c5be3616c41778886ad6e27d",
+  "liveEntry": "http://127.0.0.1:5174",
+  "dingTalkPriority": "last",
+  "limitations": [
+    "Local integration and browser verification only",
+    "No warehouse transfers/transit, loans, stock counts or equipment delivery yet",
+    "No purchase tax/invoice automation, imports, attachments, general-ledger posting or production recovery drill"
+  ],
+  "screenshots": [
+    "screenshots/27-inventory-balances.png",
+    "screenshots/28-inventory-issue.png",
+    "screenshots/29-inventory-return.png"
+  ]
+}

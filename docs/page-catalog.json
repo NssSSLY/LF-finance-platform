@@ -1,0 +1,1084 @@
+{
+  "source": "公司财务业务一体化系统_开发与前端页面流程完整规范_V1.3.docx",
+  "source_sha256": "447baefd7dbaf84a4978c0ed478e7c1eb151201bebbe140b2cae6e95fb8e5dd4",
+  "version": "V1.3",
+  "pages": [
+    {
+      "id": "UI-001",
+      "title": "经营总览",
+      "module": "门户与协同——工作台与消息",
+      "priority": "P0",
+      "businessRoute": "/boards/overview",
+      "implementation": "本地业务交互",
+      "menus": [
+        "工作台"
+      ]
+    },
+    {
+      "id": "UI-002",
+      "title": "我的工作台",
+      "module": "门户与协同——工作台与消息",
+      "priority": "P0",
+      "businessRoute": "/",
+      "implementation": "本地业务交互",
+      "menus": [
+        "工作台"
+      ]
+    },
+    {
+      "id": "UI-003",
+      "title": "消息中心",
+      "module": "门户与协同——工作台与消息",
+      "priority": "P0",
+      "businessRoute": "/workspace/messages",
+      "implementation": "本地列表与单据交互",
+      "menus": [
+        "工作台"
+      ]
+    },
+    {
+      "id": "UI-004",
+      "title": "法人账套与期间",
+      "module": "组织与权限——系统设置与钉钉",
+      "priority": "P0",
+      "businessRoute": "/system/entities",
+      "implementation": "本地列表与单据交互",
+      "menus": [
+        "系统管理"
+      ]
+    },
+    {
+      "id": "UI-005",
+      "title": "组织与考勤",
+      "module": "组织与权限——系统设置与钉钉",
+      "priority": "P0",
+      "businessRoute": "/system/organization",
+      "implementation": "本地列表与单据交互",
+      "menus": [
+        "系统管理"
+      ]
+    },
+    {
+      "id": "UI-006",
+      "title": "角色与数据权限",
+      "module": "组织与权限——系统设置与钉钉",
+      "priority": "P0",
+      "businessRoute": "/access",
+      "implementation": "本地业务交互",
+      "menus": [
+        "系统管理"
+      ]
+    },
+    {
+      "id": "UI-007",
+      "title": "审核规则与审批映射",
+      "module": "组织与权限——系统设置与钉钉",
+      "priority": "P0",
+      "businessRoute": "/system/workflows",
+      "implementation": "本地列表与单据交互",
+      "menus": [
+        "系统管理"
+      ]
+    },
+    {
+      "id": "UI-008",
+      "title": "费用与税率参数",
+      "module": "组织与权限——系统设置与钉钉",
+      "priority": "P0",
+      "businessRoute": "/system/parameters",
+      "implementation": "本地列表与单据交互",
+      "menus": [
+        "系统管理"
+      ]
+    },
+    {
+      "id": "UI-009",
+      "title": "钉钉接入",
+      "module": "组织与权限——系统设置与钉钉",
+      "priority": "P0",
+      "businessRoute": "/integrations/dingtalk",
+      "implementation": "本地业务交互",
+      "menus": [
+        "系统管理"
+      ]
+    },
+    {
+      "id": "UI-010",
+      "title": "操作审计",
+      "module": "组织与权限——系统设置与钉钉",
+      "priority": "P0",
+      "businessRoute": "/system/audit",
+      "implementation": "本地列表与单据交互",
+      "menus": [
+        "系统管理"
+      ]
+    },
+    {
+      "id": "UI-011",
+      "title": "客户档案",
+      "module": "主数据——客户供应商及财务基础",
+      "priority": "P0",
+      "businessRoute": "/master-data/customers",
+      "implementation": "本地列表与单据交互",
+      "menus": [
+        "基础资料"
+      ]
+    },
+    {
+      "id": "UI-012",
+      "title": "供应商与收款账户",
+      "module": "主数据——客户供应商及财务基础",
+      "priority": "P0",
+      "businessRoute": "/master-data/suppliers",
+      "implementation": "本地列表与单据交互",
+      "menus": [
+        "基础资料"
+      ]
+    },
+    {
+      "id": "UI-013",
+      "title": "公司银行账户",
+      "module": "主数据——客户供应商及财务基础",
+      "priority": "P0",
+      "businessRoute": "/master-data/bank-accounts",
+      "implementation": "本地列表与单据交互",
+      "menus": [
+        "基础资料"
+      ]
+    },
+    {
+      "id": "UI-014",
+      "title": "会计科目",
+      "module": "主数据——客户供应商及财务基础",
+      "priority": "P0",
+      "businessRoute": "/master-data/subjects",
+      "implementation": "本地列表与单据交互",
+      "menus": [
+        "基础资料"
+      ]
+    },
+    {
+      "id": "UI-015",
+      "title": "项目台账",
+      "module": "项目管理——项目、预算、成本营收",
+      "priority": "P0",
+      "businessRoute": "/projects",
+      "implementation": "本地业务交互",
+      "menus": [
+        "项目管理"
+      ]
+    },
+    {
+      "id": "UI-016",
+      "title": "项目档案",
+      "module": "项目管理——项目、预算、成本营收",
+      "priority": "P0",
+      "businessRoute": "/projects/profile",
+      "implementation": "本地列表与单据交互",
+      "menus": [
+        "项目管理"
+      ]
+    },
+    {
+      "id": "UI-017",
+      "title": "项目预算",
+      "module": "项目管理——项目、预算、成本营收",
+      "priority": "P0",
+      "businessRoute": "/projects/budgets",
+      "implementation": "本地列表与单据交互",
+      "menus": [
+        "项目管理"
+      ]
+    },
+    {
+      "id": "UI-018",
+      "title": "成本归集",
+      "module": "项目管理——项目、预算、成本营收",
+      "priority": "P0",
+      "businessRoute": "/projects/costs",
+      "implementation": "本地列表与单据交互",
+      "menus": [
+        "项目管理"
+      ]
+    },
+    {
+      "id": "UI-019",
+      "title": "收入与验收",
+      "module": "项目管理——项目、预算、成本营收",
+      "priority": "P0",
+      "businessRoute": "/projects/revenue",
+      "implementation": "本地列表与单据交互",
+      "menus": [
+        "项目管理"
+      ]
+    },
+    {
+      "id": "UI-020",
+      "title": "项目经营看板",
+      "module": "项目管理——项目、预算、成本营收",
+      "priority": "P0",
+      "businessRoute": "/boards/projects",
+      "implementation": "本地业务交互",
+      "menus": [
+        "项目管理"
+      ]
+    },
+    {
+      "id": "UI-021",
+      "title": "费用分摊",
+      "module": "项目管理——项目、预算、成本营收",
+      "priority": "P1",
+      "businessRoute": "/projects/allocations",
+      "implementation": "本地列表与单据交互",
+      "menus": [
+        "项目管理"
+      ]
+    },
+    {
+      "id": "UI-022",
+      "title": "项目收尾",
+      "module": "项目管理——项目、预算、成本营收",
+      "priority": "P1",
+      "businessRoute": "/projects/closing",
+      "implementation": "本地列表与单据交互",
+      "menus": [
+        "项目管理"
+      ]
+    },
+    {
+      "id": "UI-023",
+      "title": "销售合同",
+      "module": "合同管理——销售合同和采购合同",
+      "priority": "P0",
+      "businessRoute": "/contracts/sales",
+      "implementation": "本地列表与单据交互",
+      "menus": [
+        "合同管理"
+      ]
+    },
+    {
+      "id": "UI-024",
+      "title": "合同履约",
+      "module": "合同管理——销售合同和采购合同",
+      "priority": "P0",
+      "businessRoute": "/contracts/performance",
+      "implementation": "本地列表与单据交互",
+      "menus": [
+        "合同管理"
+      ]
+    },
+    {
+      "id": "UI-025",
+      "title": "采购与分包合同",
+      "module": "合同管理——销售合同和采购合同",
+      "priority": "P0",
+      "businessRoute": "/contracts/purchase",
+      "implementation": "本地列表与单据交互",
+      "menus": [
+        "合同管理"
+      ]
+    },
+    {
+      "id": "UI-026",
+      "title": "合同变更",
+      "module": "合同管理——销售合同和采购合同",
+      "priority": "P0",
+      "businessRoute": "/contracts/changes",
+      "implementation": "本地列表与单据交互",
+      "menus": [
+        "合同管理"
+      ]
+    },
+    {
+      "id": "UI-027",
+      "title": "采购申请",
+      "module": "采购与费用——采购、报销与借款",
+      "priority": "P0",
+      "businessRoute": "/procurement/requests",
+      "implementation": "本地列表与单据交互",
+      "menus": [
+        "采购管理"
+      ]
+    },
+    {
+      "id": "UI-028",
+      "title": "采购订单",
+      "module": "采购与费用——采购、报销与借款",
+      "priority": "P0",
+      "businessRoute": "/procurement/orders",
+      "implementation": "本地列表与单据交互",
+      "menus": [
+        "采购管理"
+      ]
+    },
+    {
+      "id": "UI-029",
+      "title": "到货与服务验收",
+      "module": "采购与费用——采购、报销与借款",
+      "priority": "P0",
+      "businessRoute": "/procurement/acceptance",
+      "implementation": "本地列表与单据交互",
+      "menus": [
+        "采购管理"
+      ]
+    },
+    {
+      "id": "UI-030",
+      "title": "费用申请",
+      "module": "采购与费用——采购、报销与借款",
+      "priority": "P1",
+      "businessRoute": "/expenses/requests",
+      "implementation": "本地列表与单据交互",
+      "menus": [
+        "费用管理"
+      ]
+    },
+    {
+      "id": "UI-031",
+      "title": "费用报销",
+      "module": "采购与费用——采购、报销与借款",
+      "priority": "P0",
+      "businessRoute": "/expenses",
+      "implementation": "本地业务交互",
+      "menus": [
+        "费用管理"
+      ]
+    },
+    {
+      "id": "UI-032",
+      "title": "报销审核",
+      "module": "采购与费用——采购、报销与借款",
+      "priority": "P0",
+      "businessRoute": "/expenses/reviews",
+      "implementation": "本地列表与单据交互",
+      "menus": [
+        "费用管理"
+      ]
+    },
+    {
+      "id": "UI-033",
+      "title": "员工借还款",
+      "module": "采购与费用——采购、报销与借款",
+      "priority": "P0",
+      "businessRoute": "/expenses/advances",
+      "implementation": "本地列表与单据交互",
+      "menus": [
+        "费用管理"
+      ]
+    },
+    {
+      "id": "UI-034",
+      "title": "应收台账",
+      "module": "应收与应付——债权债务、预付预收与核销",
+      "priority": "P0",
+      "businessRoute": "/ledger",
+      "implementation": "本地业务交互",
+      "menus": [
+        "往来管理",
+        "应收管理"
+      ]
+    },
+    {
+      "id": "UI-035",
+      "title": "回款认领",
+      "module": "应收与应付——债权债务、预付预收与核销",
+      "priority": "P0",
+      "businessRoute": "/receivables/receipts",
+      "implementation": "本地列表与单据交互",
+      "menus": [
+        "往来管理",
+        "应收管理"
+      ]
+    },
+    {
+      "id": "UI-036",
+      "title": "应收核销",
+      "module": "应收与应付——债权债务、预付预收与核销",
+      "priority": "P0",
+      "businessRoute": "/receivables/allocations",
+      "implementation": "本地列表与单据交互",
+      "menus": [
+        "往来管理",
+        "应收管理"
+      ]
+    },
+    {
+      "id": "UI-037",
+      "title": "催收与信用",
+      "module": "应收与应付——债权债务、预付预收与核销",
+      "priority": "P1",
+      "businessRoute": "/receivables/collection",
+      "implementation": "本地列表与单据交互",
+      "menus": [
+        "往来管理",
+        "应收管理"
+      ]
+    },
+    {
+      "id": "UI-038",
+      "title": "应付台账",
+      "module": "应收与应付——债权债务、预付预收与核销",
+      "priority": "P0",
+      "businessRoute": "/payables/ledger",
+      "implementation": "本地列表与单据交互",
+      "menus": [
+        "往来管理",
+        "应付管理"
+      ]
+    },
+    {
+      "id": "UI-039",
+      "title": "预付登记",
+      "module": "应收与应付——债权债务、预付预收与核销",
+      "priority": "P0",
+      "businessRoute": "/payables/prepayments",
+      "implementation": "本地列表与单据交互",
+      "menus": [
+        "往来管理",
+        "应付管理"
+      ]
+    },
+    {
+      "id": "UI-040",
+      "title": "应付核销",
+      "module": "应收与应付——债权债务、预付预收与核销",
+      "priority": "P0",
+      "businessRoute": "/payables/allocations",
+      "implementation": "本地列表与单据交互",
+      "menus": [
+        "往来管理",
+        "应付管理"
+      ]
+    },
+    {
+      "id": "UI-041",
+      "title": "往来对账",
+      "module": "应收与应付——债权债务、预付预收与核销",
+      "priority": "P1",
+      "businessRoute": "/ledger/reconciliation",
+      "implementation": "本地列表与单据交互",
+      "menus": [
+        "往来管理"
+      ]
+    },
+    {
+      "id": "UI-042",
+      "title": "付款申请",
+      "module": "资金与银行——支付与银行流水",
+      "priority": "P0",
+      "businessRoute": "/treasury/requests",
+      "implementation": "本地列表与单据交互",
+      "menus": [
+        "资金管理"
+      ]
+    },
+    {
+      "id": "UI-043",
+      "title": "付款执行",
+      "module": "资金与银行——支付与银行流水",
+      "priority": "P0",
+      "businessRoute": "/treasury",
+      "implementation": "本地业务交互",
+      "menus": [
+        "资金管理"
+      ]
+    },
+    {
+      "id": "UI-044",
+      "title": "转账与退款",
+      "module": "资金与银行——支付与银行流水",
+      "priority": "P1",
+      "businessRoute": "/treasury/transfers",
+      "implementation": "本地列表与单据交互",
+      "menus": [
+        "资金管理"
+      ]
+    },
+    {
+      "id": "UI-045",
+      "title": "银行流水",
+      "module": "资金与银行——支付与银行流水",
+      "priority": "P0",
+      "businessRoute": "/treasury/statements",
+      "implementation": "本地列表与单据交互",
+      "menus": [
+        "资金管理"
+      ]
+    },
+    {
+      "id": "UI-046",
+      "title": "资金计划",
+      "module": "资金与银行——支付与银行流水",
+      "priority": "P1",
+      "businessRoute": "/treasury/plans",
+      "implementation": "本地列表与单据交互",
+      "menus": [
+        "资金管理"
+      ]
+    },
+    {
+      "id": "UI-047",
+      "title": "银行余额与对账",
+      "module": "资金与银行——支付与银行流水",
+      "priority": "P0",
+      "businessRoute": "/treasury/reconciliation",
+      "implementation": "本地列表与单据交互",
+      "menus": [
+        "资金管理"
+      ]
+    },
+    {
+      "id": "UI-048",
+      "title": "开票申请",
+      "module": "发票与税务——发票进销项",
+      "priority": "P0",
+      "businessRoute": "/invoices/requests",
+      "implementation": "本地列表与单据交互",
+      "menus": [
+        "发票管理"
+      ]
+    },
+    {
+      "id": "UI-049",
+      "title": "销项发票",
+      "module": "发票与税务——发票进销项",
+      "priority": "P0",
+      "businessRoute": "/invoices/sales",
+      "implementation": "本地列表与单据交互",
+      "menus": [
+        "发票管理"
+      ]
+    },
+    {
+      "id": "UI-050",
+      "title": "进项发票",
+      "module": "发票与税务——发票进销项",
+      "priority": "P0",
+      "businessRoute": "/invoices/purchase",
+      "implementation": "本地列表与单据交互",
+      "menus": [
+        "发票管理"
+      ]
+    },
+    {
+      "id": "UI-051",
+      "title": "凭证模板",
+      "module": "会计与总账——凭证与结账",
+      "priority": "P0",
+      "businessRoute": "/accounting/templates",
+      "implementation": "本地列表与单据交互",
+      "menus": [
+        "财务核算"
+      ]
+    },
+    {
+      "id": "UI-052",
+      "title": "凭证草稿",
+      "module": "会计与总账——凭证与结账",
+      "priority": "P0",
+      "businessRoute": "/accounting/drafts",
+      "implementation": "本地列表与单据交互",
+      "menus": [
+        "财务核算"
+      ]
+    },
+    {
+      "id": "UI-053",
+      "title": "记账凭证",
+      "module": "会计与总账——凭证与结账",
+      "priority": "P0",
+      "businessRoute": "/accounting/vouchers",
+      "implementation": "本地列表与单据交互",
+      "menus": [
+        "财务核算"
+      ]
+    },
+    {
+      "id": "UI-054",
+      "title": "总账与明细账",
+      "module": "会计与总账——凭证与结账",
+      "priority": "P0",
+      "businessRoute": "/accounting/ledger",
+      "implementation": "本地列表与单据交互",
+      "menus": [
+        "财务核算"
+      ]
+    },
+    {
+      "id": "UI-055",
+      "title": "财务报表",
+      "module": "会计与总账——凭证与结账",
+      "priority": "P1",
+      "businessRoute": "/accounting/statements",
+      "implementation": "本地列表与单据交互",
+      "menus": [
+        "财务核算"
+      ]
+    },
+    {
+      "id": "UI-056",
+      "title": "期末处理",
+      "module": "会计与总账——凭证与结账",
+      "priority": "P1",
+      "businessRoute": "/accounting/period-end",
+      "implementation": "本地列表与单据交互",
+      "menus": [
+        "财务核算"
+      ]
+    },
+    {
+      "id": "UI-057",
+      "title": "结账控制台",
+      "module": "会计与总账——凭证与结账",
+      "priority": "P0",
+      "businessRoute": "/accounting/closing",
+      "implementation": "本地列表与单据交互",
+      "menus": [
+        "财务核算"
+      ]
+    },
+    {
+      "id": "UI-058",
+      "title": "固定资产与人工成本",
+      "module": "资产与分摊——资产/存货/人工",
+      "priority": "P1",
+      "businessRoute": "/assets/cards",
+      "implementation": "本地列表与单据交互",
+      "menus": [
+        "资产管理"
+      ]
+    },
+    {
+      "id": "UI-059",
+      "title": "经营分析",
+      "module": "报表与分析——经营报表",
+      "priority": "P0",
+      "businessRoute": "/reports",
+      "implementation": "本地业务交互",
+      "menus": [
+        "报表中心"
+      ]
+    },
+    {
+      "id": "UI-060",
+      "title": "预算与成本差异",
+      "module": "报表与分析——经营报表",
+      "priority": "P1",
+      "businessRoute": "/reports/variance",
+      "implementation": "本地列表与单据交互",
+      "menus": [
+        "报表中心"
+      ]
+    },
+    {
+      "id": "UI-061",
+      "title": "税种与政策",
+      "module": "税务管理——税务申报底稿",
+      "priority": "P1",
+      "businessRoute": "/tax/policies",
+      "implementation": "本地列表与单据交互",
+      "menus": [
+        "税务管理"
+      ]
+    },
+    {
+      "id": "UI-062",
+      "title": "税务测算与申报",
+      "module": "税务管理——税务申报底稿",
+      "priority": "P1",
+      "businessRoute": "/tax/declarations",
+      "implementation": "本地列表与单据交互",
+      "menus": [
+        "税务管理"
+      ]
+    },
+    {
+      "id": "UI-063",
+      "title": "完税与税会差异",
+      "module": "税务管理——税务申报底稿",
+      "priority": "P1",
+      "businessRoute": "/tax/payments",
+      "implementation": "本地列表与单据交互",
+      "menus": [
+        "税务管理"
+      ]
+    },
+    {
+      "id": "UI-064",
+      "title": "电子档案",
+      "module": "档案与审计——电子档案",
+      "priority": "P1",
+      "businessRoute": "/system/archives",
+      "implementation": "本地列表与单据交互",
+      "menus": [
+        "系统管理"
+      ]
+    },
+    {
+      "id": "UI-065",
+      "title": "仓库档案",
+      "module": "仓库与物料档案",
+      "priority": "P0",
+      "businessRoute": "/warehouse/master/warehouses",
+      "implementation": "本地列表与单据交互",
+      "menus": [
+        "仓储管理",
+        "仓储档案"
+      ]
+    },
+    {
+      "id": "UI-066",
+      "title": "库区与库位",
+      "module": "仓库与物料档案",
+      "priority": "P1",
+      "businessRoute": "/warehouse/master/locations",
+      "implementation": "本地列表与单据交互",
+      "menus": [
+        "仓储管理",
+        "仓储档案"
+      ]
+    },
+    {
+      "id": "UI-067",
+      "title": "物料档案",
+      "module": "仓库与物料档案",
+      "priority": "P0",
+      "businessRoute": "/warehouse/master/materials",
+      "implementation": "本地列表与单据交互",
+      "menus": [
+        "仓储管理",
+        "仓储档案"
+      ]
+    },
+    {
+      "id": "UI-068",
+      "title": "单位与条码",
+      "module": "仓库与物料档案",
+      "priority": "P0",
+      "businessRoute": "/warehouse/master/units",
+      "implementation": "本地列表与单据交互",
+      "menus": [
+        "仓储管理",
+        "仓储档案"
+      ]
+    },
+    {
+      "id": "UI-069",
+      "title": "供应商物料价目",
+      "module": "仓库与物料档案",
+      "priority": "P1",
+      "businessRoute": "/warehouse/master/prices",
+      "implementation": "本地列表与单据交互",
+      "menus": [
+        "仓储管理",
+        "仓储档案"
+      ]
+    },
+    {
+      "id": "UI-070",
+      "title": "到货与质检",
+      "module": "收货与库存",
+      "priority": "P0",
+      "businessRoute": "/warehouse/inbound/inspection",
+      "implementation": "本地列表与单据交互",
+      "menus": [
+        "仓储管理",
+        "入库管理"
+      ]
+    },
+    {
+      "id": "UI-071",
+      "title": "采购入库",
+      "module": "收货与库存",
+      "priority": "P0",
+      "businessRoute": "/warehouse/inbound/purchase",
+      "implementation": "本地列表与单据交互",
+      "menus": [
+        "仓储管理",
+        "入库管理"
+      ]
+    },
+    {
+      "id": "UI-072",
+      "title": "其他入库",
+      "module": "收货与库存",
+      "priority": "P1",
+      "businessRoute": "/warehouse/inbound/other",
+      "implementation": "本地列表与单据交互",
+      "menus": [
+        "仓储管理",
+        "入库管理"
+      ]
+    },
+    {
+      "id": "UI-073",
+      "title": "库存余额",
+      "module": "收货与库存",
+      "priority": "P0",
+      "businessRoute": "/inventory",
+      "implementation": "本地业务交互",
+      "menus": [
+        "仓储管理",
+        "库存台账"
+      ]
+    },
+    {
+      "id": "UI-074",
+      "title": "批次与序列号",
+      "module": "收货与库存",
+      "priority": "P1",
+      "businessRoute": "/warehouse/stock/batches",
+      "implementation": "本地列表与单据交互",
+      "menus": [
+        "仓储管理",
+        "库存台账"
+      ]
+    },
+    {
+      "id": "UI-075",
+      "title": "项目备料计划",
+      "module": "项目领用与调拨",
+      "priority": "P0",
+      "businessRoute": "/warehouse/issues/plans",
+      "implementation": "本地列表与单据交互",
+      "menus": [
+        "仓储管理",
+        "领用与借还"
+      ]
+    },
+    {
+      "id": "UI-076",
+      "title": "领用申请",
+      "module": "项目领用与调拨",
+      "priority": "P0",
+      "businessRoute": "/warehouse/issues/requests",
+      "implementation": "本地列表与单据交互",
+      "menus": [
+        "仓储管理",
+        "领用与借还"
+      ]
+    },
+    {
+      "id": "UI-077",
+      "title": "公司仓领用出库",
+      "module": "项目领用与调拨",
+      "priority": "P0",
+      "businessRoute": "/warehouse/issues/company",
+      "implementation": "本地列表与单据交互",
+      "menus": [
+        "仓储管理",
+        "领用与借还"
+      ]
+    },
+    {
+      "id": "UI-078",
+      "title": "项目仓耗用",
+      "module": "项目领用与调拨",
+      "priority": "P0",
+      "businessRoute": "/warehouse/issues/consumption",
+      "implementation": "本地列表与单据交互",
+      "menus": [
+        "仓储管理",
+        "领用与借还"
+      ]
+    },
+    {
+      "id": "UI-079",
+      "title": "调拨申请",
+      "module": "项目领用与调拨",
+      "priority": "P0",
+      "businessRoute": "/warehouse/transfers/requests",
+      "implementation": "本地列表与单据交互",
+      "menus": [
+        "仓储管理",
+        "仓间调拨"
+      ]
+    },
+    {
+      "id": "UI-080",
+      "title": "调拨出库与在途",
+      "module": "项目领用与调拨",
+      "priority": "P0",
+      "businessRoute": "/warehouse/transfers/dispatch",
+      "implementation": "本地列表与单据交互",
+      "menus": [
+        "仓储管理",
+        "仓间调拨"
+      ]
+    },
+    {
+      "id": "UI-081",
+      "title": "调拨签收",
+      "module": "项目领用与调拨",
+      "priority": "P0",
+      "businessRoute": "/warehouse/transfers/receipts",
+      "implementation": "本地列表与单据交互",
+      "menus": [
+        "仓储管理",
+        "仓间调拨"
+      ]
+    },
+    {
+      "id": "UI-082",
+      "title": "项目余料退库",
+      "module": "项目领用与调拨",
+      "priority": "P0",
+      "businessRoute": "/warehouse/issues/returns",
+      "implementation": "本地列表与单据交互",
+      "menus": [
+        "仓储管理",
+        "领用与借还"
+      ]
+    },
+    {
+      "id": "UI-083",
+      "title": "采购退货",
+      "module": "项目领用与调拨",
+      "priority": "P1",
+      "businessRoute": "/warehouse/inbound/returns",
+      "implementation": "本地列表与单据交互",
+      "menus": [
+        "仓储管理",
+        "入库管理"
+      ]
+    },
+    {
+      "id": "UI-084",
+      "title": "借用与归还",
+      "module": "项目领用与调拨",
+      "priority": "P1",
+      "businessRoute": "/warehouse/issues/loans",
+      "implementation": "本地列表与单据交互",
+      "menus": [
+        "仓储管理",
+        "领用与借还"
+      ]
+    },
+    {
+      "id": "UI-085",
+      "title": "盘点计划",
+      "module": "盘点与仓储核算",
+      "priority": "P0",
+      "businessRoute": "/warehouse/counts/plans",
+      "implementation": "本地列表与单据交互",
+      "menus": [
+        "仓储管理",
+        "库存盘点"
+      ]
+    },
+    {
+      "id": "UI-086",
+      "title": "实盘与复盘",
+      "module": "盘点与仓储核算",
+      "priority": "P0",
+      "businessRoute": "/warehouse/counts/results",
+      "implementation": "本地列表与单据交互",
+      "menus": [
+        "仓储管理",
+        "库存盘点"
+      ]
+    },
+    {
+      "id": "UI-087",
+      "title": "盘盈亏与报废",
+      "module": "盘点与仓储核算",
+      "priority": "P0",
+      "businessRoute": "/warehouse/counts/adjustments",
+      "implementation": "本地列表与单据交互",
+      "menus": [
+        "仓储管理",
+        "库存盘点"
+      ]
+    },
+    {
+      "id": "UI-088",
+      "title": "库存预警",
+      "module": "盘点与仓储核算",
+      "priority": "P1",
+      "businessRoute": "/warehouse/stock/warnings",
+      "implementation": "本地列表与单据交互",
+      "menus": [
+        "仓储管理",
+        "库存台账"
+      ]
+    },
+    {
+      "id": "UI-089",
+      "title": "收发存与追溯",
+      "module": "盘点与仓储核算",
+      "priority": "P0",
+      "businessRoute": "/warehouse/stock/movements",
+      "implementation": "本地列表与单据交互",
+      "menus": [
+        "仓储管理",
+        "库存台账"
+      ]
+    },
+    {
+      "id": "UI-090",
+      "title": "物料成本结转",
+      "module": "盘点与仓储核算",
+      "priority": "P0",
+      "businessRoute": "/warehouse/costs",
+      "implementation": "本地列表与单据交互",
+      "menus": [
+        "仓储管理"
+      ]
+    },
+    {
+      "id": "UI-091",
+      "title": "项目设备台账",
+      "module": "盘点与仓储核算",
+      "priority": "P1",
+      "businessRoute": "/assets/project-equipment",
+      "implementation": "本地列表与单据交互",
+      "menus": [
+        "资产管理"
+      ]
+    },
+    {
+      "id": "UI-092",
+      "title": "采购三单匹配",
+      "module": "盘点与仓储核算",
+      "priority": "P0",
+      "businessRoute": "/procurement/matching",
+      "implementation": "本地列表与单据交互",
+      "menus": [
+        "采购管理"
+      ]
+    },
+    {
+      "id": "UI-093",
+      "title": "项目阶段与成员",
+      "module": "项目与字典配置",
+      "priority": "P0",
+      "businessRoute": "/projects/members",
+      "implementation": "本地列表与单据交互",
+      "menus": [
+        "项目管理"
+      ]
+    },
+    {
+      "id": "UI-094",
+      "title": "业务字典",
+      "module": "项目与字典配置",
+      "priority": "P0",
+      "businessRoute": "/settings",
+      "implementation": "本地业务交互",
+      "menus": [
+        "系统管理"
+      ]
+    },
+    {
+      "id": "UI-095",
+      "title": "字典版本与发布",
+      "module": "项目与字典配置",
+      "priority": "P1",
+      "businessRoute": "/system/dictionary-versions",
+      "implementation": "本地列表与单据交互",
+      "menus": [
+        "系统管理"
+      ]
+    }
+  ]
+}

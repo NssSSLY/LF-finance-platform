@@ -1,0 +1,33 @@
+{
+  "source": "公司财务业务一体化系统_开发与前端页面流程完整规范_V1.3.docx",
+  "source_sha256": "447baefd7dbaf84a4978c0ed478e7c1eb151201bebbe140b2cae6e95fb8e5dd4",
+  "output": "公司财务业务一体化系统_开发与前端页面流程完整规范_V1.4.docx",
+  "paragraphs": 1222,
+  "tables": 112,
+  "original_preserved": true,
+  "added_chapter": 45,
+  "visual_render_verified": true,
+  "pdf_pages": 241,
+  "render_method": "Native Microsoft Word PDF export and bundled PDFium PNG rasterization",
+  "review_pages": [
+    1,
+    2,
+    235,
+    236,
+    237,
+    238,
+    239,
+    240,
+    241
+  ],
+  "original_body_blocks": 1300,
+  "changed_original_blocks": [
+    5,
+    7,
+    8,
+    13,
+    14
+  ],
+  "original_body_unchanged_except_cover_and_navigation_verified": true,
+  "visual_review_scope": "All altered pages: cover and navigation; original chapter boundary; every page of appended chapter 45"
+}
